@@ -39,6 +39,7 @@ jobs:
       # Zeigt auch, wie lange das Holen dauert.
       - name: Pakete holen
         run: |
+          set +e
           start=$(date +%s)
           xcodebuild -resolvePackageDependencies \
             -project YEM1N.xcodeproj -scheme YEM1N \
