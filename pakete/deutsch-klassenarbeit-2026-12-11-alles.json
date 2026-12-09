@@ -1,0 +1,3235 @@
+{
+ "klasse": "Klasse 3",
+ "fach": "Deutsch",
+ "arbeit": "Deutscharbeit 11.12. Alles üben",
+ "uebungen": [
+  {
+   "titel": "s oder ß: alle Wörter",
+   "gruppe": "Lernwörter 2: In der Natur",
+   "symbol": "ß",
+   "tipp": "Das sind alle 20 Lernwörter von Blatt Nr. 2.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Gru_",
+     "antwort": "der Gruß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "der Gruß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Strau_",
+     "antwort": "der Strauß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "der Strauß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Spa_",
+     "antwort": "der Spaß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "der Spaß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "das Gra_",
+     "antwort": "das Gras",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "das Gras"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Fu_",
+     "antwort": "der Fuß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "der Fuß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Spie_",
+     "antwort": "der Spieß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "der Spieß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Klo_",
+     "antwort": "der Kloß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "der Kloß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "das Flo_",
+     "antwort": "das Floß",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "das Floß"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die Mau_",
+     "antwort": "die Maus",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "die Maus"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die Gan_",
+     "antwort": "die Gans",
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
+     "erklaerung": "die Gans"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "bei_t",
+     "antwort": "beißt",
+     "hinweis": "Denke an die Grundform: beißen",
+     "erklaerung": "beißt, Grundform beißen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "hei_t",
+     "antwort": "heißt",
+     "hinweis": "Denke an die Grundform: heißen",
+     "erklaerung": "heißt, Grundform heißen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "gie_t",
+     "antwort": "gießt",
+     "hinweis": "Denke an die Grundform: gießen",
+     "erklaerung": "gießt, Grundform gießen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "flie_t",
+     "antwort": "fließt",
+     "hinweis": "Denke an die Grundform: fließen",
+     "erklaerung": "fließt, Grundform fließen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "lie_t",
+     "antwort": "liest",
+     "hinweis": "Denke an die Grundform: lesen",
+     "erklaerung": "liest, Grundform lesen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "genie_t",
+     "antwort": "genießt",
+     "hinweis": "Denke an die Grundform: genießen",
+     "erklaerung": "genießt, Grundform genießen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "schmei_t",
+     "antwort": "schmeißt",
+     "hinweis": "Denke an die Grundform: schmeißen",
+     "erklaerung": "schmeißt, Grundform schmeißen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "schlie_t",
+     "antwort": "schließt",
+     "hinweis": "Denke an die Grundform: schließen",
+     "erklaerung": "schließt, Grundform schließen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "ra_t",
+     "antwort": "rast",
+     "hinweis": "Denke an die Grundform: rasen",
+     "erklaerung": "rast, Grundform rasen"
+    },
+    {
+     "art": "text",
+     "frage": "s oder ß? Schreibe das Lernwort.",
+     "rechnung": "lö_t",
+     "antwort": "löst",
+     "hinweis": "Denke an die Grundform: lösen",
+     "erklaerung": "löst, Grundform lösen"
+    }
+   ]
+  },
+  {
+   "titel": "Im Satz: alle Wörter",
+   "gruppe": "Lernwörter 2: In der Natur",
+   "symbol": "ß",
+   "tipp": "Jedes Lernwort von Blatt Nr. 2 kommt einmal vor.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Ich schreibe Oma eine Karte mit einem lieben ___.",
+     "antwort": "Gruß",
+     "hinweis": "Es beginnt mit Gr.",
+     "erklaerung": "Gruß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Mama bekommt einen bunten ___ Blumen.",
+     "antwort": "Strauß",
+     "hinweis": "Es beginnt mit Str.",
+     "erklaerung": "Strauß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Das Spiel macht uns viel ___.",
+     "antwort": "Spaß",
+     "hinweis": "Es beginnt mit Sp.",
+     "erklaerung": "Spaß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Die Kuh frisst grünes ___.",
+     "antwort": "Gras",
+     "hinweis": "Es beginnt mit Gr.",
+     "erklaerung": "Gras"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Der Schuh passt nicht an meinen ___.",
+     "antwort": "Fuß",
+     "hinweis": "Es beginnt mit F.",
+     "erklaerung": "Fuß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Der Hund ___ in den Knochen.",
+     "antwort": "beißt",
+     "hinweis": "Grundform: beißen",
+     "erklaerung": "Der Hund beißt in den Knochen."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Mein Bruder ___ Emil.",
+     "antwort": "heißt",
+     "hinweis": "Grundform: heißen",
+     "erklaerung": "Mein Bruder heißt Emil."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Opa ___ die Blumen mit der Kanne.",
+     "antwort": "gießt",
+     "hinweis": "Grundform: gießen",
+     "erklaerung": "Opa gießt die Blumen."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Der Bach ___ durch den Wald.",
+     "antwort": "fließt",
+     "hinweis": "Grundform: fließen",
+     "erklaerung": "Der Bach fließt durch den Wald."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Lea ___ ein spannendes Buch.",
+     "antwort": "liest",
+     "hinweis": "Grundform: lesen",
+     "erklaerung": "Lea liest ein Buch."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Wir braten das Fleisch am ___ über dem Feuer.",
+     "antwort": "Spieß",
+     "hinweis": "Es beginnt mit Sp.",
+     "erklaerung": "Spieß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Zum Braten gibt es einen runden ___ aus Kartoffeln.",
+     "antwort": "Kloß",
+     "hinweis": "Es beginnt mit Kl.",
+     "erklaerung": "Kloß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Wir fahren mit einem ___ aus Holz über den See.",
+     "antwort": "Floß",
+     "hinweis": "Es beginnt mit Fl.",
+     "erklaerung": "Floß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Die Katze jagt eine kleine graue ___.",
+     "antwort": "Maus",
+     "hinweis": "Es beginnt mit M.",
+     "erklaerung": "Maus"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Auf der Wiese schnattert eine weiße ___.",
+     "antwort": "Gans",
+     "hinweis": "Es beginnt mit G.",
+     "erklaerung": "Gans"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Oma ___ die warme Sonne im Garten.",
+     "antwort": "genießt",
+     "hinweis": "Grundform: genießen",
+     "erklaerung": "Oma genießt die Sonne."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Tom ___ den Ball weit über den Zaun.",
+     "antwort": "schmeißt",
+     "hinweis": "Grundform: schmeißen",
+     "erklaerung": "Tom schmeißt den Ball."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Papa ___ am Abend die Tür ab.",
+     "antwort": "schließt",
+     "hinweis": "Grundform: schließen",
+     "erklaerung": "Papa schließt die Tür ab."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Das Auto ___ viel zu schnell um die Ecke.",
+     "antwort": "rast",
+     "hinweis": "Grundform: rasen",
+     "erklaerung": "Das Auto rast um die Ecke."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Mia ___ das schwere Rätsel.",
+     "antwort": "löst",
+     "hinweis": "Grundform: lösen",
+     "erklaerung": "Mia löst das Rätsel."
+    }
+   ]
+  },
+  {
+   "titel": "Mehrzahl",
+   "gruppe": "Lernwörter 2: In der Natur",
+   "symbol": "ß",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "der Gruß",
+     "antwort": "Grüße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Gruß, die Grüße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "der Strauß",
+     "antwort": "Sträuße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Strauß, die Sträuße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "der Spaß",
+     "antwort": "Späße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Spaß, die Späße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "das Gras",
+     "antwort": "Gräser",
+     "hinweis": "Viele ...",
+     "erklaerung": "das Gras, die Gräser"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "der Fuß",
+     "antwort": "Füße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Fuß, die Füße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "der Spieß",
+     "antwort": "Spieße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Spieß, die Spieße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "der Kloß",
+     "antwort": "Klöße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Kloß, die Klöße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "das Floß",
+     "antwort": "Flöße",
+     "hinweis": "Viele ...",
+     "erklaerung": "das Floß, die Flöße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "die Maus",
+     "antwort": "Mäuse",
+     "hinweis": "Viele ...",
+     "erklaerung": "die Maus, die Mäuse"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. So hörst du, ob s oder ß richtig ist.",
+     "rechnung": "die Gans",
+     "antwort": "Gänse",
+     "hinweis": "Viele ...",
+     "erklaerung": "die Gans, die Gänse"
+    }
+   ]
+  },
+  {
+   "titel": "Grundform",
+   "gruppe": "Lernwörter 2: In der Natur",
+   "symbol": "ß",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er beißt",
+     "antwort": "beißen",
+     "hinweis": "wir ...",
+     "erklaerung": "er beißt, wir beißen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er heißt",
+     "antwort": "heißen",
+     "hinweis": "wir ...",
+     "erklaerung": "er heißt, wir heißen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er gießt",
+     "antwort": "gießen",
+     "hinweis": "wir ...",
+     "erklaerung": "er gießt, wir gießen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er fließt",
+     "antwort": "fließen",
+     "hinweis": "wir ...",
+     "erklaerung": "er fließt, wir fließen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er liest",
+     "antwort": "lesen",
+     "hinweis": "wir ...",
+     "erklaerung": "er liest, wir lesen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er genießt",
+     "antwort": "genießen",
+     "hinweis": "wir ...",
+     "erklaerung": "er genießt, wir genießen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er schmeißt",
+     "antwort": "schmeißen",
+     "hinweis": "wir ...",
+     "erklaerung": "er schmeißt, wir schmeißen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er schließt",
+     "antwort": "schließen",
+     "hinweis": "wir ...",
+     "erklaerung": "er schließt, wir schließen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er rast",
+     "antwort": "rasen",
+     "hinweis": "wir ...",
+     "erklaerung": "er rast, wir rasen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er löst",
+     "antwort": "lösen",
+     "hinweis": "wir ...",
+     "erklaerung": "er löst, wir lösen"
+    }
+   ]
+  },
+  {
+   "titel": "Wo fehlt das h: alle Wörter",
+   "gruppe": "Lernwörter 3: Gemeinsam leben",
+   "symbol": "h",
+   "tipp": "Das sind alle 21 Lernwörter von Blatt Nr. 3.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Za_n",
+     "antwort": "der Zahn",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "der Zahn"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die Hö_le",
+     "antwort": "die Höhle",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "die Höhle"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die Za_l",
+     "antwort": "die Zahl",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "die Zahl"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "das O_r",
+     "antwort": "das Ohr",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "das Ohr"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "das Ja_r",
+     "antwort": "das Jahr",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "das Jahr"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die U_r",
+     "antwort": "die Uhr",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "die Uhr"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Fö_n",
+     "antwort": "der Föhn",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "der Föhn"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Klo_",
+     "antwort": "der Kloß",
+     "hinweis": "s oder ß?",
+     "erklaerung": "der Kloß"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "der Bo_rer",
+     "antwort": "der Bohrer",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "der Bohrer"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die Sa_ne",
+     "antwort": "die Sahne",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "die Sahne"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "das Me_l",
+     "antwort": "das Mehl",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "das Mehl"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
+     "rechnung": "die Bo_ne",
+     "antwort": "die Bohne",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "die Bohne"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "fa_ren",
+     "antwort": "fahren",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "fahren"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "fü_len",
+     "antwort": "fühlen",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "fühlen"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "rü_ren",
+     "antwort": "rühren",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "rühren"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "wo_nen",
+     "antwort": "wohnen",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "wohnen"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "ze_n",
+     "antwort": "zehn",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "zehn"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "kü_l",
+     "antwort": "kühl",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "kühl"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "wü_len",
+     "antwort": "wühlen",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "wühlen"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "o_ne",
+     "antwort": "ohne",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "ohne"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
+     "rechnung": "ne_men",
+     "antwort": "nehmen",
+     "hinweis": "Der Selbstlaut klingt lang.",
+     "erklaerung": "nehmen"
+    }
+   ]
+  },
+  {
+   "titel": "Im Satz: alle Wörter",
+   "gruppe": "Lernwörter 3: Gemeinsam leben",
+   "symbol": "h",
+   "tipp": "Jedes Lernwort von Blatt Nr. 3 kommt einmal vor.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Mir wackelt vorne ein ___.",
+     "antwort": "Zahn",
+     "hinweis": "Es beginnt mit Z.",
+     "erklaerung": "Zahn"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Der Bär schläft im Winter in seiner ___.",
+     "antwort": "Höhle",
+     "hinweis": "Es beginnt mit H.",
+     "erklaerung": "Höhle"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Die Sieben ist meine liebste ___.",
+     "antwort": "Zahl",
+     "hinweis": "Es beginnt mit Z.",
+     "erklaerung": "Zahl"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Oma flüstert mir etwas ins ___.",
+     "antwort": "Ohr",
+     "hinweis": "Es beginnt mit O.",
+     "erklaerung": "Ohr"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Zwölf Monate sind ein ___.",
+     "antwort": "Jahr",
+     "hinweis": "Es beginnt mit J.",
+     "erklaerung": "Jahr"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Wie spät ist es? Schau auf die ___.",
+     "antwort": "Uhr",
+     "hinweis": "Es beginnt mit U.",
+     "erklaerung": "Uhr"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Wir ___ mit dem Bus zur Schule.",
+     "antwort": "fahren",
+     "hinweis": "Es beginnt mit f.",
+     "erklaerung": "Wir fahren mit dem Bus."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Meine Hände ___ den weichen Stoff.",
+     "antwort": "fühlen",
+     "hinweis": "Es beginnt mit f.",
+     "erklaerung": "Meine Hände fühlen den Stoff."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Wir ___ den Teig mit dem Löffel um.",
+     "antwort": "rühren",
+     "hinweis": "Es beginnt mit r.",
+     "erklaerung": "Wir rühren den Teig um."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Meine Großeltern ___ in einem kleinen Dorf.",
+     "antwort": "wohnen",
+     "hinweis": "Es beginnt mit w.",
+     "erklaerung": "Sie wohnen in einem Dorf."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Nach dem Duschen trockne ich die Haare mit dem ___.",
+     "antwort": "Föhn",
+     "hinweis": "Es beginnt mit F.",
+     "erklaerung": "Föhn"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Auf meinem Teller liegt ein dicker ___ mit Soße.",
+     "antwort": "Kloß",
+     "hinweis": "Es beginnt mit Kl.",
+     "erklaerung": "Kloß"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Papa macht mit dem ___ ein Loch in die Wand.",
+     "antwort": "Bohrer",
+     "hinweis": "Es beginnt mit B.",
+     "erklaerung": "Bohrer"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Auf den Kuchen kommt süße ___.",
+     "antwort": "Sahne",
+     "hinweis": "Es beginnt mit S.",
+     "erklaerung": "Sahne"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Für das Brot braucht der Bäcker viel ___.",
+     "antwort": "Mehl",
+     "hinweis": "Es beginnt mit M.",
+     "erklaerung": "Mehl"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Im Garten wächst eine grüne ___ an der Stange.",
+     "antwort": "Bohne",
+     "hinweis": "Es beginnt mit B.",
+     "erklaerung": "Bohne"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es als Wort.",
+     "rechnung": "Neun und eins sind ___.",
+     "antwort": "zehn",
+     "hinweis": "Schreibe die Zahl als Wort.",
+     "erklaerung": "zehn"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Im Keller ist es dunkel und ___.",
+     "antwort": "kühl",
+     "hinweis": "Es ist das Gegenteil von warm.",
+     "erklaerung": "kühl"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Die Schweine ___ mit der Nase im Schlamm.",
+     "antwort": "wühlen",
+     "hinweis": "Es beginnt mit w.",
+     "erklaerung": "Die Schweine wühlen im Schlamm."
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Bei Regen gehe ich nie ___ Jacke aus dem Haus.",
+     "antwort": "ohne",
+     "hinweis": "Es ist das Gegenteil von mit.",
+     "erklaerung": "ohne"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Lernwort fehlt? Schreibe es.",
+     "rechnung": "Wir ___ uns jeder einen Apfel aus dem Korb.",
+     "antwort": "nehmen",
+     "hinweis": "Es beginnt mit n.",
+     "erklaerung": "Wir nehmen uns einen Apfel."
+    }
+   ]
+  },
+  {
+   "titel": "Mehrzahl",
+   "gruppe": "Lernwörter 3: Gemeinsam leben",
+   "symbol": "h",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "der Zahn",
+     "antwort": "Zähne",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Zahn, die Zähne"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "die Höhle",
+     "antwort": "Höhlen",
+     "hinweis": "Viele ...",
+     "erklaerung": "die Höhle, die Höhlen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "die Zahl",
+     "antwort": "Zahlen",
+     "hinweis": "Viele ...",
+     "erklaerung": "die Zahl, die Zahlen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "das Ohr",
+     "antwort": "Ohren",
+     "hinweis": "Viele ...",
+     "erklaerung": "das Ohr, die Ohren"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "das Jahr",
+     "antwort": "Jahre",
+     "hinweis": "Viele ...",
+     "erklaerung": "das Jahr, die Jahre"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "die Uhr",
+     "antwort": "Uhren",
+     "hinweis": "Viele ...",
+     "erklaerung": "die Uhr, die Uhren"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "der Föhn",
+     "antwort": "Föhne",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Föhn, die Föhne"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "der Kloß",
+     "antwort": "Klöße",
+     "hinweis": "Viele ...",
+     "erklaerung": "der Kloß, die Klöße"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Mehrzahl. Das h bleibt.",
+     "rechnung": "die Bohne",
+     "antwort": "Bohnen",
+     "hinweis": "Viele ...",
+     "erklaerung": "die Bohne, die Bohnen"
+    }
+   ]
+  },
+  {
+   "titel": "Verben mit h",
+   "gruppe": "Lernwörter 3: Gemeinsam leben",
+   "symbol": "h",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein. Das h bleibt.",
+     "rechnung": "Er ___ mit dem Rad. (fahren)",
+     "antwort": "fährt",
+     "hinweis": "Aus a wird ä.",
+     "erklaerung": "Er fährt mit dem Rad."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein. Das h bleibt.",
+     "rechnung": "Du ___ mit dem Roller. (fahren)",
+     "antwort": "fährst",
+     "hinweis": "Aus a wird ä.",
+     "erklaerung": "Du fährst mit dem Roller."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein. Das h bleibt.",
+     "rechnung": "Sie ___ sich heute müde. (fühlen)",
+     "antwort": "fühlt",
+     "erklaerung": "Sie fühlt sich müde."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein. Das h bleibt.",
+     "rechnung": "Ich ___ die Suppe um. (rühren)",
+     "antwort": "rühre",
+     "erklaerung": "Ich rühre die Suppe um."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein. Das h bleibt.",
+     "rechnung": "Mein Freund ___ nebenan. (wohnen)",
+     "antwort": "wohnt",
+     "erklaerung": "Mein Freund wohnt nebenan."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein. Das h bleibt.",
+     "rechnung": "Der Maulwurf ___ in der Erde. (wühlen)",
+     "antwort": "wühlt",
+     "erklaerung": "Der Maulwurf wühlt in der Erde."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein.",
+     "rechnung": "Er ___ sich ein Brot. (nehmen)",
+     "antwort": "nimmt",
+     "hinweis": "Hier ändert sich viel: aus eh wird i mit mm.",
+     "erklaerung": "Er nimmt sich ein Brot."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Form ein.",
+     "rechnung": "Du ___ dir einen Apfel. (nehmen)",
+     "antwort": "nimmst",
+     "hinweis": "Hier ändert sich viel: aus eh wird i mit mm.",
+     "erklaerung": "Du nimmst dir einen Apfel."
+    }
+   ]
+  },
+  {
+   "titel": "Wortfamilien",
+   "gruppe": "Wörter mit Dehnungs-h",
+   "symbol": "h",
+   "tipp": "Der Wortstamm hilft beim Merken.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "kühl, Kühlschrank, Kuh, verkühlt",
+     "antwort": "Kuh",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm kühl. Kuh gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "Zahl, bezahlt, zahm, verzählen",
+     "antwort": "zahm",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm zahl. zahm gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "Fehler, gefehlt, Fehltage, Feld",
+     "antwort": "Feld",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm fehl. Feld gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "Lehrer, belehrt, leer, Lehre",
+     "antwort": "leer",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm lehr. leer gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "dehnen, dehnbar, denken, gedehnt",
+     "antwort": "denken",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm dehn. denken gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "Rahmen, eingerahmt, Rasen, Bilderrahmen",
+     "antwort": "Rasen",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm rahm. Rasen gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "fahren, Fahrrad, Farbe, Fahrer",
+     "antwort": "Farbe",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm fahr. Farbe gehört nicht dazu."
+    },
+    {
+     "art": "text",
+     "frage": "Ein Wort gehört nicht zur Wortfamilie. Schreibe es auf.",
+     "rechnung": "wohnen, Wohnung, Woche, bewohnt",
+     "antwort": "Woche",
+     "hinweis": "Suche den gleichen Wortstamm.",
+     "erklaerung": "Wortstamm wohn. Woche gehört nicht dazu."
+    }
+   ]
+  },
+  {
+   "titel": "Wortstamm finden",
+   "gruppe": "Wörter mit Dehnungs-h",
+   "symbol": "h",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
+     "rechnung": "kühl, eisgekühlt, Kühlhaus",
+     "antwort": "kühl",
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
+     "erklaerung": "kühl"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
+     "rechnung": "Zahl, gezählt, bezahlt",
+     "antwort": "zahl",
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
+     "erklaerung": "zahl"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
+     "rechnung": "Fehler, gefehlt, verfehlen",
+     "antwort": "fehl",
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
+     "erklaerung": "fehl"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
+     "rechnung": "Lehrer, Lehrerin, belehrt",
+     "antwort": "lehr",
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
+     "erklaerung": "lehr"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
+     "rechnung": "dehnen, dehnbar, gedehnt",
+     "antwort": "dehn",
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
+     "erklaerung": "dehn"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
+     "rechnung": "eingerahmt, umrahmen, Holzrahmen",
+     "antwort": "rahm",
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
+     "erklaerung": "rahm"
+    }
+   ]
+  },
+  {
+   "titel": "Im Satz finden",
+   "gruppe": "Wörter mit Dehnungs-h",
+   "symbol": "h",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Der Rahmen ist aus Holz.",
+     "antwort": "Rahmen",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Rahmen"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Mia fährt mit dem Rad.",
+     "antwort": "fährt",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "fährt"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Auf der Straße lauern viele Gefahren.",
+     "antwort": "Gefahren",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Gefahren"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Das war ein gutes Gefühl.",
+     "antwort": "Gefühl",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Gefühl"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Vorne am Rad leuchtet ein Strahler.",
+     "antwort": "Strahler",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Strahler"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Der Zug kommt sowohl am Montag als auch am Samstag.",
+     "antwort": "sowohl",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "sowohl"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Ich kenne alle Verkehrsregeln.",
+     "antwort": "Verkehrsregeln",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Verkehrsregeln"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Die Milch ist im Kühlschrank.",
+     "antwort": "Kühlschrank",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Kühlschrank"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Tim hat zwei Fehltage.",
+     "antwort": "Fehltage",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "Fehltage"
+    },
+    {
+     "art": "text",
+     "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
+     "rechnung": "Das Gummi ist dehnbar.",
+     "antwort": "dehnbar",
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
+     "erklaerung": "dehnbar"
+    }
+   ]
+  },
+  {
+   "titel": "Silben trennen",
+   "gruppe": "Wörter mit Dehnungs-h",
+   "symbol": "h",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Schuhe",
+     "antwort": "Schu-he",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Schu-he"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Kühe",
+     "antwort": "Kü-he",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Kü-he"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "drehen",
+     "antwort": "dre-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "dre-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "stehen",
+     "antwort": "ste-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "ste-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Mühe",
+     "antwort": "Mü-he",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Mü-he"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Ruhe",
+     "antwort": "Ru-he",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Ru-he"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Nähe",
+     "antwort": "Nä-he",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Nä-he"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "sehen",
+     "antwort": "se-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "se-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Rehe",
+     "antwort": "Re-he",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Re-he"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "Zehen",
+     "antwort": "Ze-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "Ze-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "flehen",
+     "antwort": "fle-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "fle-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "ziehen",
+     "antwort": "zie-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "zie-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "wehen",
+     "antwort": "we-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "we-hen"
+    },
+    {
+     "art": "text",
+     "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
+     "rechnung": "drohen",
+     "antwort": "dro-hen",
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
+     "erklaerung": "dro-hen"
+    }
+   ]
+  },
+  {
+   "titel": "Adjektive bilden",
+   "gruppe": "Adjektive mit ig und lich",
+   "symbol": "ig",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Freund",
+     "antwort": "freundlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "der Freund, freundlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Durst",
+     "antwort": "durstig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Durst, durstig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Schmutz",
+     "antwort": "schmutzig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Schmutz, schmutzig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "das Herz",
+     "antwort": "herzlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "das Herz, herzlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "das Grün",
+     "antwort": "grünlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "das Grün, grünlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Speck",
+     "antwort": "speckig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Speck, speckig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "das Glück",
+     "antwort": "glücklich",
+     "hinweis": "Endung lich",
+     "erklaerung": "das Glück, glücklich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Witz",
+     "antwort": "witzig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Witz, witzig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Schuld",
+     "antwort": "schuldig",
+     "hinweis": "Endung ig",
+     "erklaerung": "die Schuld, schuldig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Sport",
+     "antwort": "sportlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "der Sport, sportlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Ärger",
+     "antwort": "ärgerlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "der Ärger, ärgerlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Mut",
+     "antwort": "mutig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Mut, mutig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Biss",
+     "antwort": "bissig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Biss, bissig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "das Kind",
+     "antwort": "kindlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "das Kind, kindlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Dreck",
+     "antwort": "dreckig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Dreck, dreckig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Wind",
+     "antwort": "windig",
+     "hinweis": "Endung ig",
+     "erklaerung": "der Wind, windig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Herbst",
+     "antwort": "herbstlich",
+     "hinweis": "Endung lich",
+     "erklaerung": "der Herbst, herbstlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Angst",
+     "antwort": "ängstlich",
+     "hinweis": "Endung lich, aus A wird ä",
+     "erklaerung": "die Angst, ängstlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "der Punkt",
+     "antwort": "pünktlich",
+     "hinweis": "Endung lich, aus u wird ü",
+     "erklaerung": "der Punkt, pünktlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Ecke",
+     "antwort": "eckig",
+     "hinweis": "Endung ig, das e fällt weg",
+     "erklaerung": "die Ecke, eckig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Kraft",
+     "antwort": "kräftig",
+     "hinweis": "Endung ig, aus a wird ä",
+     "erklaerung": "die Kraft, kräftig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Langeweile",
+     "antwort": "langweilig",
+     "hinweis": "Endung ig, zwei e fallen weg",
+     "erklaerung": "die Langeweile, langweilig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Sonne",
+     "antwort": "sonnig",
+     "hinweis": "Endung ig, das e fällt weg",
+     "erklaerung": "die Sonne, sonnig"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Gefahr",
+     "antwort": "gefährlich",
+     "hinweis": "Endung lich, aus a wird ä",
+     "erklaerung": "die Gefahr, gefährlich"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Nomen ein Adjektiv mit ig oder lich. Schreibe es klein.",
+     "rechnung": "die Macht",
+     "antwort": "mächtig",
+     "hinweis": "Endung ig, aus a wird ä",
+     "erklaerung": "die Macht, mächtig"
+    }
+   ]
+  },
+  {
+   "titel": "ig oder lich",
+   "gruppe": "Adjektive mit ig und lich",
+   "symbol": "ig",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "sprach___",
+     "antwort": "sprachlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "sprachlich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "ängst___",
+     "antwort": "ängstlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "ängstlich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "kräft___",
+     "antwort": "kräftig",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "kräftig"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "schwier___",
+     "antwort": "schwierig",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "schwierig"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "schreck___",
+     "antwort": "schrecklich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "schrecklich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "kuschel___",
+     "antwort": "kuschelig",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "kuschelig"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "biss___",
+     "antwort": "bissig",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "bissig"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "abenteuer___",
+     "antwort": "abenteuerlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "abenteuerlich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "traur___",
+     "antwort": "traurig",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "traurig"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "ärger___",
+     "antwort": "ärgerlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "ärgerlich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "lust___",
+     "antwort": "lustig",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "lustig"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "unheim___",
+     "antwort": "unheimlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "unheimlich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "fröh___",
+     "antwort": "fröhlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "fröhlich"
+    },
+    {
+     "art": "text",
+     "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
+     "rechnung": "leser___",
+     "antwort": "leserlich",
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
+     "erklaerung": "leserlich"
+    }
+   ]
+  },
+  {
+   "titel": "Nomen im Adjektiv",
+   "gruppe": "Adjektive mit ig und lich",
+   "symbol": "ig",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "gefährlich",
+     "antwort": "die Gefahr",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "gefährlich, die Gefahr"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "sonnig",
+     "antwort": "die Sonne",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "sonnig, die Sonne"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "mächtig",
+     "antwort": "die Macht",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "mächtig, die Macht"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "pünktlich",
+     "antwort": "der Punkt",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "pünktlich, der Punkt"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "glücklich",
+     "antwort": "das Glück",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "glücklich, das Glück"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "witzig",
+     "antwort": "der Witz",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "witzig, der Witz"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "ängstlich",
+     "antwort": "die Angst",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "ängstlich, die Angst"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "kräftig",
+     "antwort": "die Kraft",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "kräftig, die Kraft"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "freundlich",
+     "antwort": "der Freund",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "freundlich, der Freund"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen steckt in dem Adjektiv? Schreibe es mit Begleiter.",
+     "rechnung": "windig",
+     "antwort": "der Wind",
+     "hinweis": "Suche den Wortstamm. Nomen schreibt man groß.",
+     "erklaerung": "windig, der Wind"
+    }
+   ]
+  },
+  {
+   "titel": "Gefühle und Gedanken",
+   "gruppe": "Nomen",
+   "symbol": "N",
+   "tipp": "Auch Gefühle und Gedanken sind Nomen. Man schreibt sie groß.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Mina hat große Wut im Bauch.",
+     "antwort": "Wut",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Wut"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Der Junge schreit voller Zorn.",
+     "antwort": "Zorn",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Zorn"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Papa hat heute gute Laune.",
+     "antwort": "Laune",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Laune"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Lisa hat Ärger mit ihrer Schwester.",
+     "antwort": "Ärger",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Ärger"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Ben hat keine Lust auf das Spiel.",
+     "antwort": "Lust",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Lust"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Meine Freundin hat eine tolle Idee.",
+     "antwort": "Idee",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Idee"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Der Hund hat Angst vor dem Gewitter.",
+     "antwort": "Angst",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Angst"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Das Kind braucht Mut auf dem Sprungbrett.",
+     "antwort": "Mut",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Mut"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Oma strahlt vor Freude über den Brief.",
+     "antwort": "Freude",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Freude"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Im Auto bekommt Tim Langeweile.",
+     "antwort": "Langeweile",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Langeweile"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Nach dem Sport hat Ole großen Durst.",
+     "antwort": "Durst",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Durst"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
+     "rechnung": "Alle Menschen wünschen sich Frieden.",
+     "antwort": "Frieden",
+     "hinweis": "Das Nomen kannst du nicht anfassen.",
+     "erklaerung": "Frieden"
+    }
+   ]
+  },
+  {
+   "titel": "Großschreiben",
+   "gruppe": "Nomen",
+   "symbol": "N",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Tim hat großen hunger.",
+     "antwort": "Hunger",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Hunger"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Das Fest macht allen spaß.",
+     "antwort": "Spaß",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Spaß"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Ich habe vor der Arbeit keine angst.",
+     "antwort": "Angst",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Angst"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Zum Geburtstag wünsche ich dir viel glück.",
+     "antwort": "Glück",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Glück"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "In der Nacht hatte Lena einen albtraum.",
+     "antwort": "Albtraum",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Albtraum"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Vom Lärm bekommt Mama kopfschmerzen.",
+     "antwort": "Kopfschmerzen",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Kopfschmerzen"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Wir brauchen frische luft im Zimmer.",
+     "antwort": "Luft",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Luft"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Mit viel mut klettert Ali auf den Baum.",
+     "antwort": "Mut",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Mut"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "Das war eine schöne überraschung.",
+     "antwort": "Überraschung",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Überraschung"
+    },
+    {
+     "art": "text",
+     "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
+     "rechnung": "So eine gemeinheit!",
+     "antwort": "Gemeinheit",
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
+     "erklaerung": "Gemeinheit"
+    }
+   ]
+  },
+  {
+   "titel": "Nomen mit heit und keit",
+   "gruppe": "Nomen",
+   "symbol": "N",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "sauber",
+     "antwort": "die Sauberkeit",
+     "hinweis": "Endung keit",
+     "erklaerung": "sauber, die Sauberkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "ehrlich",
+     "antwort": "die Ehrlichkeit",
+     "hinweis": "Nach lich kommt keit.",
+     "erklaerung": "ehrlich, die Ehrlichkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "frei",
+     "antwort": "die Freiheit",
+     "hinweis": "Endung heit",
+     "erklaerung": "frei, die Freiheit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "unsicher",
+     "antwort": "die Unsicherheit",
+     "hinweis": "Endung heit",
+     "erklaerung": "unsicher, die Unsicherheit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "krank",
+     "antwort": "die Krankheit",
+     "hinweis": "Endung heit",
+     "erklaerung": "krank, die Krankheit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "dankbar",
+     "antwort": "die Dankbarkeit",
+     "hinweis": "Nach bar kommt keit.",
+     "erklaerung": "dankbar, die Dankbarkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "sicher",
+     "antwort": "die Sicherheit",
+     "hinweis": "Endung heit",
+     "erklaerung": "sicher, die Sicherheit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "schwierig",
+     "antwort": "die Schwierigkeit",
+     "hinweis": "Nach ig kommt keit.",
+     "erklaerung": "schwierig, die Schwierigkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "dumm",
+     "antwort": "die Dummheit",
+     "hinweis": "Endung heit",
+     "erklaerung": "dumm, die Dummheit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "fröhlich",
+     "antwort": "die Fröhlichkeit",
+     "hinweis": "Nach lich kommt keit.",
+     "erklaerung": "fröhlich, die Fröhlichkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "dunkel",
+     "antwort": "die Dunkelheit",
+     "hinweis": "Endung heit",
+     "erklaerung": "dunkel, die Dunkelheit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "müde",
+     "antwort": "die Müdigkeit",
+     "hinweis": "Das e fällt weg, dann kommt igkeit.",
+     "erklaerung": "müde, die Müdigkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "schnell",
+     "antwort": "die Schnelligkeit",
+     "hinweis": "Hier kommt igkeit.",
+     "erklaerung": "schnell, die Schnelligkeit"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Adjektiv ein Nomen mit heit oder keit. Schreibe es mit Begleiter.",
+     "rechnung": "klein",
+     "antwort": "die Kleinigkeit",
+     "hinweis": "Hier kommt igkeit.",
+     "erklaerung": "klein, die Kleinigkeit"
+    }
+   ]
+  },
+  {
+   "titel": "Nomen mit ung bilden",
+   "gruppe": "Nomen",
+   "symbol": "N",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "einladen",
+     "antwort": "die Einladung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "einladen, die Einladung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "überraschen",
+     "antwort": "die Überraschung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "überraschen, die Überraschung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "enttäuschen",
+     "antwort": "die Enttäuschung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "enttäuschen, die Enttäuschung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "wohnen",
+     "antwort": "die Wohnung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "wohnen, die Wohnung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "üben",
+     "antwort": "die Übung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "üben, die Übung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "lösen",
+     "antwort": "die Lösung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "lösen, die Lösung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "erzählen",
+     "antwort": "die Erzählung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "erzählen, die Erzählung"
+    },
+    {
+     "art": "text",
+     "frage": "Bilde aus dem Verb ein Nomen mit ung. Schreibe es mit Begleiter.",
+     "rechnung": "wandern",
+     "antwort": "die Wanderung",
+     "hinweis": "Nomen mit ung haben den Begleiter die.",
+     "erklaerung": "wandern, die Wanderung"
+    }
+   ]
+  },
+  {
+   "titel": "Verb im Nomen",
+   "gruppe": "Nomen",
+   "symbol": "N",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Einladung",
+     "antwort": "einladen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Einladung, einladen"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Überraschung",
+     "antwort": "überraschen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Überraschung, überraschen"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Rechnung",
+     "antwort": "rechnen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Rechnung, rechnen"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Enttäuschung",
+     "antwort": "enttäuschen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Enttäuschung, enttäuschen"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Wohnung",
+     "antwort": "wohnen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Wohnung, wohnen"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Zeichnung",
+     "antwort": "zeichnen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Zeichnung, zeichnen"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Übung",
+     "antwort": "üben",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Übung, üben"
+    },
+    {
+     "art": "text",
+     "frage": "Aus welchem Verb ist das Nomen gebildet? Schreibe die Grundform klein.",
+     "rechnung": "die Lösung",
+     "antwort": "lösen",
+     "hinweis": "Nimm ung weg und hänge en an.",
+     "erklaerung": "die Lösung, lösen"
+    }
+   ]
+  },
+  {
+   "titel": "Wortbaustein am Ende",
+   "gruppe": "Nomen",
+   "symbol": "N",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Sauberkeit",
+     "antwort": "keit",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Sauberkeit: keit"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Freiheit",
+     "antwort": "heit",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Freiheit: heit"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Einladung",
+     "antwort": "ung",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Einladung: ung"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Ehrlichkeit",
+     "antwort": "keit",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Ehrlichkeit: keit"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Krankheit",
+     "antwort": "heit",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Krankheit: heit"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Rechnung",
+     "antwort": "ung",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Rechnung: ung"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Dunkelheit",
+     "antwort": "heit",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Dunkelheit: heit"
+    },
+    {
+     "art": "text",
+     "frage": "Welcher Wortbaustein steht am Ende des Nomens? Schreibe ihn auf.",
+     "rechnung": "Überraschung",
+     "antwort": "ung",
+     "hinweis": "heit, keit oder ung",
+     "erklaerung": "Überraschung: ung"
+    }
+   ]
+  },
+  {
+   "titel": "Personalformen",
+   "gruppe": "Verben",
+   "symbol": "V",
+   "tipp": "ich e, du st, er sie es t, wir en, ihr t, sie en",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Ich ___ ein Bilderbuch. (suchen)",
+     "antwort": "suche",
+     "hinweis": "ich: Endung e",
+     "erklaerung": "Ich suche ein Bilderbuch."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Du ___ das Wörterbuch. (suchen)",
+     "antwort": "suchst",
+     "hinweis": "du: Endung st",
+     "erklaerung": "Du suchst das Wörterbuch."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Er ___ einen lustigen Comic. (suchen)",
+     "antwort": "sucht",
+     "hinweis": "er, sie, es: Endung t",
+     "erklaerung": "Er sucht einen Comic."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Wir ___ einen Platz. (suchen)",
+     "antwort": "suchen",
+     "hinweis": "wir: Endung en",
+     "erklaerung": "Wir suchen einen Platz."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Ihr ___ im Internet. (suchen)",
+     "antwort": "sucht",
+     "hinweis": "ihr: Endung t",
+     "erklaerung": "Ihr sucht im Internet."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Die Kinder ___ im Buch. (suchen)",
+     "antwort": "suchen",
+     "hinweis": "sie (viele): Endung en",
+     "erklaerung": "Die Kinder suchen im Buch."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Die Zwerge ___ in einer Höhle. (hausen)",
+     "antwort": "hausen",
+     "hinweis": "sie (viele): Endung en",
+     "erklaerung": "Die Zwerge hausen in einer Höhle."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Der Frosch ___ am Teich. (leben)",
+     "antwort": "lebt",
+     "hinweis": "er, sie, es: Endung t",
+     "erklaerung": "Der Frosch lebt am Teich."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Oma ___ selten. (schimpfen)",
+     "antwort": "schimpft",
+     "hinweis": "er, sie, es: Endung t",
+     "erklaerung": "Oma schimpft selten."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Du ___ sehr laut. (lachen)",
+     "antwort": "lachst",
+     "hinweis": "du: Endung st",
+     "erklaerung": "Du lachst sehr laut."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Ich ___ ein Bild. (malen)",
+     "antwort": "male",
+     "hinweis": "ich: Endung e",
+     "erklaerung": "Ich male ein Bild."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Ihr ___ im Garten. (spielen)",
+     "antwort": "spielt",
+     "hinweis": "ihr: Endung t",
+     "erklaerung": "Ihr spielt im Garten."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Heute ___ etwas Lustiges. (passieren)",
+     "antwort": "passiert",
+     "hinweis": "er, sie, es: Endung t",
+     "erklaerung": "Heute passiert etwas Lustiges."
+    },
+    {
+     "art": "text",
+     "frage": "Setze das Verb in der richtigen Personalform ein.",
+     "rechnung": "Wir ___ ein Lied. (singen)",
+     "antwort": "singen",
+     "hinweis": "wir: Endung en",
+     "erklaerung": "Wir singen ein Lied."
+    }
+   ]
+  },
+  {
+   "titel": "Wortstamm",
+   "gruppe": "Verben",
+   "symbol": "V",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "suchen",
+     "antwort": "such",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "suchen: such"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "leben",
+     "antwort": "leb",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "leben: leb"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "schimpfen",
+     "antwort": "schimpf",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "schimpfen: schimpf"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "hausen",
+     "antwort": "haus",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "hausen: haus"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "lachen",
+     "antwort": "lach",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "lachen: lach"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "malen",
+     "antwort": "mal",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "malen: mal"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "spielen",
+     "antwort": "spiel",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "spielen: spiel"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe den Wortstamm des Verbs. Lass die Endung weg.",
+     "rechnung": "singen",
+     "antwort": "sing",
+     "hinweis": "Nimm en weg.",
+     "erklaerung": "singen: sing"
+    }
+   ]
+  },
+  {
+   "titel": "Unregelmäßige Verben",
+   "gruppe": "Verben",
+   "symbol": "V",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Er ___ ein Buch. (lesen)",
+     "antwort": "liest",
+     "hinweis": "Aus e wird ie.",
+     "erklaerung": "Er liest ein Buch."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Du ___ die Zeitung. (lesen)",
+     "antwort": "liest",
+     "hinweis": "Aus e wird ie.",
+     "erklaerung": "Du liest die Zeitung."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Die Kinder ___ leise. (lesen)",
+     "antwort": "lesen",
+     "hinweis": "Bei vielen bleibt die Grundform.",
+     "erklaerung": "Die Kinder lesen leise."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Sie ___ einen Vogel. (sehen)",
+     "antwort": "sieht",
+     "hinweis": "Aus e wird ie.",
+     "erklaerung": "Sie sieht einen Vogel."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Du ___ den Mond. (sehen)",
+     "antwort": "siehst",
+     "hinweis": "Aus e wird ie.",
+     "erklaerung": "Du siehst den Mond."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Ihr ___ den Film. (sehen)",
+     "antwort": "seht",
+     "hinweis": "Bei ihr bleibt das e.",
+     "erklaerung": "Ihr seht den Film."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Es ___ heute Suppe. (geben)",
+     "antwort": "gibt",
+     "hinweis": "Aus e wird i.",
+     "erklaerung": "Es gibt heute Suppe."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Du ___ mir die Hand. (geben)",
+     "antwort": "gibst",
+     "hinweis": "Aus e wird i.",
+     "erklaerung": "Du gibst mir die Hand."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Ihr ___ uns den Ball. (geben)",
+     "antwort": "gebt",
+     "hinweis": "Bei ihr bleibt das e.",
+     "erklaerung": "Ihr gebt uns den Ball."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Er ___ gegen den Ball. (treten)",
+     "antwort": "tritt",
+     "hinweis": "Aus e wird i, mit tt.",
+     "erklaerung": "Er tritt gegen den Ball."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Du ___ in die Pfütze. (treten)",
+     "antwort": "trittst",
+     "hinweis": "Aus e wird i, mit tt.",
+     "erklaerung": "Du trittst in die Pfütze."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Du ___ mir ein Buch. (empfehlen)",
+     "antwort": "empfiehlst",
+     "hinweis": "Aus eh wird ieh.",
+     "erklaerung": "Du empfiehlst mir ein Buch."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Sie ___ das Eis mit Sahne. (empfehlen)",
+     "antwort": "empfiehlt",
+     "hinweis": "Aus eh wird ieh.",
+     "erklaerung": "Sie empfiehlt das Eis."
+    },
+    {
+     "art": "text",
+     "frage": "Achtung, das Verb ändert sich. Setze die richtige Form ein.",
+     "rechnung": "Ich ___ dir den Film. (empfehlen)",
+     "antwort": "empfehle",
+     "hinweis": "Bei ich bleibt das e.",
+     "erklaerung": "Ich empfehle dir den Film."
+    }
+   ]
+  },
+  {
+   "titel": "Grundform finden",
+   "gruppe": "Verben",
+   "symbol": "V",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er liest",
+     "antwort": "lesen",
+     "hinweis": "wir ...",
+     "erklaerung": "er liest, wir lesen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "sie sieht",
+     "antwort": "sehen",
+     "hinweis": "wir ...",
+     "erklaerung": "sie sieht, wir sehen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "es gibt",
+     "antwort": "geben",
+     "hinweis": "wir ...",
+     "erklaerung": "es gibt, wir geben"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er tritt",
+     "antwort": "treten",
+     "hinweis": "wir ...",
+     "erklaerung": "er tritt, wir treten"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "du empfiehlst",
+     "antwort": "empfehlen",
+     "hinweis": "wir ...",
+     "erklaerung": "du empfiehlst, wir empfehlen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "du trittst",
+     "antwort": "treten",
+     "hinweis": "wir ...",
+     "erklaerung": "du trittst, wir treten"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "ihr seht",
+     "antwort": "sehen",
+     "hinweis": "wir ...",
+     "erklaerung": "ihr seht, wir sehen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "ihr gebt",
+     "antwort": "geben",
+     "hinweis": "wir ...",
+     "erklaerung": "ihr gebt, wir geben"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "er nimmt",
+     "antwort": "nehmen",
+     "hinweis": "wir ...",
+     "erklaerung": "er nimmt, wir nehmen"
+    },
+    {
+     "art": "text",
+     "frage": "Schreibe die Grundform des Verbs.",
+     "rechnung": "sie fährt",
+     "antwort": "fahren",
+     "hinweis": "wir ...",
+     "erklaerung": "sie fährt, wir fahren"
+    }
+   ]
+  },
+  {
+   "titel": "Verben mit Wortbaustein",
+   "gruppe": "Verben",
+   "symbol": "V",
+   "tipp": "Manche Wortbausteine stehen im Satz getrennt vom Verb.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Der Junge dreht den Wasserhahn auf.",
+     "antwort": "aufdrehen",
+     "hinweis": "auf + drehen",
+     "erklaerung": "Der Junge dreht den Wasserhahn auf. Grundform: aufdrehen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Die Mutter stellt das Auto ab.",
+     "antwort": "abstellen",
+     "hinweis": "ab + stellen",
+     "erklaerung": "Die Mutter stellt das Auto ab. Grundform: abstellen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Die Kinder laufen schnell weg.",
+     "antwort": "weglaufen",
+     "hinweis": "weg + laufen",
+     "erklaerung": "Die Kinder laufen schnell weg. Grundform: weglaufen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Der Junge hört nicht zu.",
+     "antwort": "zuhören",
+     "hinweis": "zu + hören",
+     "erklaerung": "Der Junge hört nicht zu. Grundform: zuhören"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Die Eltern lesen die Geschichte vor.",
+     "antwort": "vorlesen",
+     "hinweis": "vor + lesen",
+     "erklaerung": "Die Eltern lesen die Geschichte vor. Grundform: vorlesen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Das Mädchen malt das Bild ab.",
+     "antwort": "abmalen",
+     "hinweis": "ab + malen",
+     "erklaerung": "Das Mädchen malt das Bild ab. Grundform: abmalen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Das Kind hebt den Ball auf.",
+     "antwort": "aufheben",
+     "hinweis": "auf + heben",
+     "erklaerung": "Das Kind hebt den Ball auf. Grundform: aufheben"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Der Vater zieht die Jacke an.",
+     "antwort": "anziehen",
+     "hinweis": "an + ziehen",
+     "erklaerung": "Der Vater zieht die Jacke an. Grundform: anziehen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Opa saugt die Krümel ab.",
+     "antwort": "absaugen",
+     "hinweis": "ab + saugen",
+     "erklaerung": "Opa saugt die Krümel ab. Grundform: absaugen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Die Kinder lachen den Clown aus.",
+     "antwort": "auslachen",
+     "hinweis": "aus + lachen",
+     "erklaerung": "Die Kinder lachen den Clown aus. Grundform: auslachen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Tom bringt den Müll weg.",
+     "antwort": "wegbringen",
+     "hinweis": "weg + bringen",
+     "erklaerung": "Tom bringt den Müll weg. Grundform: wegbringen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Familie Kurz zieht in das Haus ein.",
+     "antwort": "einziehen",
+     "hinweis": "ein + ziehen",
+     "erklaerung": "Familie Kurz zieht in das Haus ein. Grundform: einziehen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Mia rechnet die Aufgabe vor.",
+     "antwort": "vorrechnen",
+     "hinweis": "vor + rechnen",
+     "erklaerung": "Mia rechnet die Aufgabe vor. Grundform: vorrechnen"
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb hat zwei Teile. Schreibe es in der Grundform zusammen.",
+     "rechnung": "Das Blatt fällt vom Baum ab.",
+     "antwort": "abfallen",
+     "hinweis": "ab + fallen",
+     "erklaerung": "Das Blatt fällt vom Baum ab. Grundform: abfallen"
+    }
+   ]
+  },
+  {
+   "titel": "Getrennte Verben einsetzen",
+   "gruppe": "Verben",
+   "symbol": "V",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Papa ___ eine Geschichte ___. (vorlesen)",
+     "antwort": "liest vor",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Papa liest eine Geschichte vor."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Lena ___ den Wasserhahn ___. (aufdrehen)",
+     "antwort": "dreht auf",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Lena dreht den Wasserhahn auf."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Der Hase ___ schnell ___. (weglaufen)",
+     "antwort": "läuft weg",
+     "hinweis": "Aus au wird äu.",
+     "erklaerung": "Der Hase läuft schnell weg."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Ich ___ meine Jacke ___. (anziehen)",
+     "antwort": "ziehe an",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Ich ziehe meine Jacke an."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Du ___ mir gut ___. (zuhören)",
+     "antwort": "hörst zu",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Du hörst mir gut zu."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Wir ___ den Müll ___. (wegbringen)",
+     "antwort": "bringen weg",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Wir bringen den Müll weg."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Ole ___ das Bild ___. (abmalen)",
+     "antwort": "malt ab",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Ole malt das Bild ab."
+    },
+    {
+     "art": "text",
+     "frage": "Das Verb teilt sich im Satz. Schreibe die zwei fehlenden Wörter hintereinander.",
+     "rechnung": "Mama ___ das Rad ___. (abstellen)",
+     "antwort": "stellt ab",
+     "hinweis": "Erst das Verb, dann der Baustein.",
+     "erklaerung": "Mama stellt das Rad ab."
+    }
+   ]
+  },
+  {
+   "titel": "Bedeutung",
+   "gruppe": "Fremdwörter",
+   "symbol": "F",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "einkaufen gehen",
+     "antwort": "shoppen",
+     "hinweis": "Es beginnt mit sh. Ein Verb, klein.",
+     "erklaerung": "einkaufen gehen: shoppen"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Kinder",
+     "antwort": "Kids",
+     "hinweis": "Es beginnt mit K.",
+     "erklaerung": "Kinder: Kids"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Gaststätte",
+     "antwort": "Restaurant",
+     "hinweis": "Es beginnt mit R.",
+     "erklaerung": "Gaststätte: Restaurant"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Arbeit",
+     "antwort": "Job",
+     "hinweis": "Es beginnt mit J.",
+     "erklaerung": "Arbeit: Job"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Geschichte",
+     "antwort": "Story",
+     "hinweis": "Es beginnt mit St.",
+     "erklaerung": "Geschichte: Story"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Rollbrett",
+     "antwort": "Skateboard",
+     "hinweis": "Es beginnt mit Sk.",
+     "erklaerung": "Rollbrett: Skateboard"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Polizeichef im Wilden Westen",
+     "antwort": "Sheriff",
+     "hinweis": "Es beginnt mit Sh.",
+     "erklaerung": "Polizeichef im Wilden Westen: Sheriff"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Kleinkind",
+     "antwort": "Baby",
+     "hinweis": "Es beginnt mit B.",
+     "erklaerung": "Kleinkind: Baby"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "Feier",
+     "antwort": "Party",
+     "hinweis": "Es beginnt mit P.",
+     "erklaerung": "Feier: Party"
+    },
+    {
+     "art": "text",
+     "frage": "Welches Fremdwort passt zu der Erklärung? Schreibe es auf.",
+     "rechnung": "gemütlich laufen als Sport",
+     "antwort": "joggen",
+     "hinweis": "Es beginnt mit j. Ein Verb, klein.",
+     "erklaerung": "gemütlich laufen als Sport: joggen"
+    }
+   ]
+  },
+  {
+   "titel": "Richtig schreiben",
+   "gruppe": "Fremdwörter",
+   "symbol": "F",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "sho__en",
+     "antwort": "shoppen",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "shoppen"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Ki_s",
+     "antwort": "Kids",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Kids"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Rest__rant",
+     "antwort": "Restaurant",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Restaurant"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "J_b",
+     "antwort": "Job",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Job"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Stor_",
+     "antwort": "Story",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Story"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Sk_teb__rd",
+     "antwort": "Skateboard",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Skateboard"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Sheri__",
+     "antwort": "Sheriff",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Sheriff"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Bab_",
+     "antwort": "Baby",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Baby"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "Part_",
+     "antwort": "Party",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "Party"
+    },
+    {
+     "art": "text",
+     "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
+     "rechnung": "jo__en",
+     "antwort": "joggen",
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
+     "erklaerung": "joggen"
+    }
+   ]
+  },
+  {
+   "titel": "Er, Sie oder Es",
+   "gruppe": "Eine Geschichte überarbeiten",
+   "symbol": "G",
+   "tipp": "Wiederholungen machen eine Geschichte langweilig.",
+   "aufgaben": [
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Wir finden eine Kiste. Die Kiste klemmt.",
+     "antwort": "Sie",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Wir finden eine Kiste. Sie klemmt."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Alex holt einen Stein. Der Stein ist schwer.",
+     "antwort": "Er",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Alex holt einen Stein. Er ist schwer."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Am Baum hängt ein Schloss. Das Schloss ist rostig.",
+     "antwort": "Es",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Am Baum hängt ein Schloss. Es ist rostig."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Mina sucht ihre Tasche. Die Tasche liegt im Flur.",
+     "antwort": "Sie",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Mina sucht ihre Tasche. Sie liegt im Flur."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Im Gras liegt ein Schlüssel. Der Schlüssel glänzt.",
+     "antwort": "Er",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Im Gras liegt ein Schlüssel. Er glänzt."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Opa baut ein Floß. Das Floß schwimmt gut.",
+     "antwort": "Es",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Opa baut ein Floß. Es schwimmt gut."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Vor uns steht eine Tür. Die Tür quietscht.",
+     "antwort": "Sie",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Vor uns steht eine Tür. Sie quietscht."
+    },
+    {
+     "art": "text",
+     "frage": "Das Nomen kommt zweimal vor. Welches Wort passt besser an den zweiten Satzanfang: Er, Sie oder Es?",
+     "rechnung": "Der Deckel wackelt. Der Deckel springt auf.",
+     "antwort": "Er",
+     "hinweis": "der wird Er, die wird Sie, das wird Es.",
+     "erklaerung": "Der Deckel wackelt. Er springt auf."
+    }
+   ]
+  },
+  {
+   "titel": "Anfang finden",
+   "gruppe": "Eine Geschichte überarbeiten",
+   "symbol": "G",
+   "aufgaben": [
+    {
+     "art": "zahl",
+     "frage": "Die Sätze sind durcheinander. Welcher Satz gehört an den Anfang? Tippe die Nummer.",
+     "rechnung": "1 Aufgeregt öffnen wir die Kiste.\n2 Es ist ein kalter Morgen.\n3 Auf einmal springt der Deckel auf.",
+     "antwort": "2",
+     "hinweis": "Am Anfang erfährst du, wann und wo die Geschichte spielt.",
+     "erklaerung": "Satz 2 sagt, wann die Geschichte beginnt."
+    },
+    {
+     "art": "zahl",
+     "frage": "Die Sätze sind durcheinander. Welcher Satz gehört an den Anfang? Tippe die Nummer.",
+     "rechnung": "1 Plötzlich bellt ein Hund.\n2 Wir rennen schnell nach Hause.\n3 An einem Sonntag gehen wir in den Wald.",
+     "antwort": "3",
+     "hinweis": "Am Anfang erfährst du, wann und wo die Geschichte spielt.",
+     "erklaerung": "Satz 3 sagt, wann und wo es losgeht."
+    },
+    {
+     "art": "zahl",
+     "frage": "Die Sätze sind durcheinander. Welcher Satz gehört an den Anfang? Tippe die Nummer.",
+     "rechnung": "1 In den Ferien fahren wir an den See.\n2 Dann kippt das Boot um.\n3 Am Ende lachen alle.",
+     "antwort": "1",
+     "hinweis": "Am Anfang erfährst du, wann und wo die Geschichte spielt.",
+     "erklaerung": "Satz 1 sagt, wann und wo es losgeht."
+    },
+    {
+     "art": "zahl",
+     "frage": "Die Sätze sind durcheinander. Welcher Satz gehört an den Anfang? Tippe die Nummer.",
+     "rechnung": "1 Zum Schluss essen wir Kuchen.\n2 Danach packt Lea die Geschenke aus.\n3 Heute hat Lea Geburtstag.",
+     "antwort": "3",
+     "hinweis": "Am Anfang erfährst du, wann und wo die Geschichte spielt.",
+     "erklaerung": "Satz 3 ist der Anfang."
+    }
+   ]
+  },
+  {
+   "titel": "Schluss finden",
+   "gruppe": "Eine Geschichte überarbeiten",
+   "symbol": "G",
+   "aufgaben": [
+    {
+     "art": "zahl",
+     "frage": "Welcher Satz passt an den Schluss der Geschichte? Tippe die Nummer.",
+     "rechnung": "1 Wir suchen einen Stein.\n2 Endlich ist die Kiste offen.\n3 Aber sie klemmt.",
+     "antwort": "2",
+     "hinweis": "Am Schluss ist das Problem gelöst.",
+     "erklaerung": "Satz 2: Das Problem ist gelöst."
+    },
+    {
+     "art": "zahl",
+     "frage": "Welcher Satz passt an den Schluss der Geschichte? Tippe die Nummer.",
+     "rechnung": "1 Zuerst suchen wir im Keller.\n2 Die Katze ist weg.\n3 Am Abend liegt sie wieder in ihrem Korb.",
+     "antwort": "3",
+     "hinweis": "Am Schluss ist das Problem gelöst.",
+     "erklaerung": "Satz 3: Alles ist wieder gut."
+    },
+    {
+     "art": "zahl",
+     "frage": "Welcher Satz passt an den Schluss der Geschichte? Tippe die Nummer.",
+     "rechnung": "1 Glücklich fahren wir nach Hause.\n2 Das Rad hat einen Platten.\n3 Papa holt das Flickzeug.",
+     "antwort": "1",
+     "hinweis": "Am Schluss ist das Problem gelöst.",
+     "erklaerung": "Satz 1 ist der Schluss."
+    },
+    {
+     "art": "zahl",
+     "frage": "Welcher Satz passt an den Schluss der Geschichte? Tippe die Nummer.",
+     "rechnung": "1 Es regnet in Strömen.\n2 Wir haben keinen Schirm dabei.\n3 Zum Glück nimmt uns Oma im Auto mit.",
+     "antwort": "3",
+     "hinweis": "Am Schluss ist das Problem gelöst.",
+     "erklaerung": "Satz 3: Das Problem ist gelöst."
+    }
+   ]
+  },
+  {
+   "titel": "Ganze Sätze",
+   "gruppe": "Eine Geschichte überarbeiten",
+   "symbol": "G",
+   "aufgaben": [
+    {
+     "art": "zahl",
+     "frage": "Eine Zeile ist kein ganzer Satz. Tippe die Nummer.",
+     "rechnung": "1 Wir suchen einen Stein.\n2 Ein Werkzeug.\n3 Alex schlägt gegen das Schloss.",
+     "antwort": "2",
+     "hinweis": "Ein ganzer Satz hat ein Verb.",
+     "erklaerung": "In Zeile 2 fehlt das Verb."
+    },
+    {
+     "art": "zahl",
+     "frage": "Eine Zeile ist kein ganzer Satz. Tippe die Nummer.",
+     "rechnung": "1 Der schwere Deckel.\n2 Die Kiste klemmt.\n3 Wir sind aufgeregt.",
+     "antwort": "1",
+     "hinweis": "Ein ganzer Satz hat ein Verb.",
+     "erklaerung": "In Zeile 1 fehlt das Verb."
+    },
+    {
+     "art": "zahl",
+     "frage": "Eine Zeile ist kein ganzer Satz. Tippe die Nummer.",
+     "rechnung": "1 Mina läuft ins Haus.\n2 Sie knallt die Tür zu.\n3 Voller Zorn.",
+     "antwort": "3",
+     "hinweis": "Ein ganzer Satz hat ein Verb.",
+     "erklaerung": "In Zeile 3 fehlt das Verb."
+    },
+    {
+     "art": "zahl",
+     "frage": "Eine Zeile ist kein ganzer Satz. Tippe die Nummer.",
+     "rechnung": "1 Papa ruft Hallo.\n2 Schlechte Laune.\n3 Mina jammert laut.",
+     "antwort": "2",
+     "hinweis": "Ein ganzer Satz hat ein Verb.",
+     "erklaerung": "In Zeile 2 fehlt das Verb."
+    }
+   ]
+  }
+ ]
+}
