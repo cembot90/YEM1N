@@ -170,7 +170,7 @@ enum FehlerAnalyse {
             return rest(ausdruck, q: q, r: r, qi: qi, ri: ri)
         case "vergleich":
             return vergleich(soll: antwort, ist: eingabe, erklaerung: erklaerung)
-        case "text":
+        case "text", "diktat":
             return text(soll: antwort, ist: eingabe)
         case "mauer":
             return nil

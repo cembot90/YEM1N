@@ -97,7 +97,7 @@ enum PaketImport {
                     .flatMap { try? JSONEncoder().encode($0) }
                     .flatMap { String(data: $0, encoding: .utf8) } ?? ""
                 let aufgabe: Aufgabe
-                if ap.art == "wahl" {
+                if ap.art == "wahl" && paket.fach == "Vorschule" {
                     // Vorschule: rechnung = Bild, hinweis = türkische Frage, erklaerung = große Zahl,
                     // antwort2 = Folge, reihenJSON = Antwortknöpfe
                     reihenJSON = (try? JSONEncoder().encode(ap.optionen ?? []))
@@ -121,6 +121,9 @@ enum PaketImport {
                                       antwort2: ap.antwort2 ?? "",
                                       reihenJSON: reihenJSON,
                                       reihenfolge: j)
+                    // Antworten zum Antippen in normalen Arbeiten (wie bei Android) und das kleine Bild
+                    aufgabe.optionen = (ap.optionen ?? []).joined(separator: "\n")
+                    aufgabe.bild = ap.bild ?? ""
                 }
                 context.insert(aufgabe)
                 aufgabe.uebung = uebung

@@ -567,6 +567,13 @@ liest die App jede neue Aufgabe von selbst vor, ohne Tippen. Die Frage
 kommt auch bei der Einrichtung des Kind-Geräts im letzten Schritt.
 Rechtschreibaufgaben und Zahlenmauern werden nicht vorgelesen, weil das
 die Lösung verraten würde.</li>
+<li><strong>Diktat:</strong> Bei Diktat-Aufgaben liest die App ein Wort
+vor, dann einen Satz dazu und noch einmal das Wort. Das Kind tippt das
+Wort, ohne es zu sehen. Der große Lautsprecher in der Mitte spielt es
+noch einmal ab. Das Diktat spricht auch, wenn das Vorlesen sonst
+ausgeschaltet ist, also bitte den Ton am Gerät anlassen. Groß und Klein
+zählen. Nach einem Fehler hört das Kind das Wort noch einmal und hat
+einen zweiten Versuch.</li>
 <li><strong>Lob:</strong> Nach einer richtigen Antwort steht jedes Mal
 ein anderes Lob da, manchmal mit dem Namen des Kindes. Bei 3, 5, 8 und 10
 richtigen Antworten hintereinander gibt es ein Serien-Lob, das auch
@@ -1298,6 +1305,11 @@ AUFGABENARTEN (alle Antworten sind Text)
 {"art": "text", "frage": "Welcher Buchstabe fehlt?", "rechnung": "Hun?", "antwort": "d", "hinweis": "...", "erklaerung": "Hund, Mehrzahl Hunde"}
 - Frage immer nach einem einzelnen Wort oder Buchstaben, nie nach ganzen Sätzen. Es gibt genau eine richtige Antwort. Groß und Klein werden unterschieden.
 - Bei Lückenwörtern steht "?" an der Stelle der Lücke.
+
+5a) Diktat, "art": "diktat"
+{"art": "diktat", "frage": "Hör zu und schreibe das Wort.", "rechnung": "Ich schicke dir einen lieben Gruß.", "antwort": "der Gruß", "hinweis": "s oder ß?"}
+- "antwort" ist das Wort, das vorgelesen und getippt wird. "rechnung" ist ein kurzer Satz mit dem Wort, er wird nur gesprochen und nie gezeigt.
+- Nur einzelne Wörter (bei Nomen mit Begleiter), keine ganzen Sätze. Braucht die App-Version ab Dezember 2026.
 
 6) Antippen für kleine Kinder, "art": "wahl"
 {"art": "wahl", "frage": "Wie viele Äpfel siehst du?", "bild": "🍎🍎🍎", "optionen": ["2", "3", "5"], "antwort": "3"}

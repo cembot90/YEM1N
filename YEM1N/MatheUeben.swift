@@ -468,7 +468,9 @@ struct UebungInhalt: View {
                 AufgabenBild(code: a.bild)
             }
 
-            if a.art == "mauer" {
+            if a.art == Diktat.art {
+                diktatKopf(a)
+            } else if a.art == "mauer" {
                 mauer(a)
             } else {
                 if let (x, y) = a.faktoren, a.hinweis.isEmpty, !istProbe {
@@ -511,6 +513,37 @@ struct UebungInhalt: View {
         .kopfschuetteln(wackeln)
         .overlay(alignment: .topTrailing) { vorlesenKnopf(a) }
         .padding(.horizontal, 20)
+    }
+
+    /// Diktat: Das Wort bleibt verborgen, bis geprüft ist. Der Satz dazu wird nur gesprochen.
+    @ViewBuilder
+    private func diktatKopf(_ a: Aufgabe) -> some View {
+        if bewertet != nil {
+            Text(a.antwort)
+                .font(.system(size: gross ? 52 : 38, weight: .heavy, design: .rounded))
+                .foregroundStyle(Color.white)
+                .multilineTextAlignment(.center)
+                .minimumScaleFactor(0.6)
+        } else {
+            Button { diktatVorlesen(a) } label: {
+                Image(systemName: "speaker.wave.3.fill")
+                    .font(.system(size: 40, weight: .heavy))
+                    .foregroundStyle(Theme.navy)
+                    .frame(width: 96, height: 96)
+                    .background(Theme.gelb, in: Circle())
+            }
+            .buttonStyle(TastenStil())
+            .accessibilityLabel("Noch einmal hören")
+            Text("Tippe auf den Lautsprecher, um es noch einmal zu hören.")
+                .font(.system(.subheadline, design: .rounded).weight(.semibold))
+                .foregroundStyle(Color.white.opacity(0.7))
+                .multilineTextAlignment(.center)
+        }
+    }
+
+    private func diktatVorlesen(_ a: Aufgabe) {
+        Sprecher.shared.sprich(Diktat.sprechtext(wort: a.antwort, satz: a.rechnung),
+                               code: "de-DE", immer: true, langsam: true)
     }
 
     @ViewBuilder
@@ -713,7 +746,7 @@ struct UebungInhalt: View {
                 }
             }
             .padding(.horizontal, 24)
-        } else if a.art == "text" {
+        } else if a.art == "text" || a.art == Diktat.art {
             TextAntwortFeld(text: $eingabe) { pruefen(a) }
         } else if a.art == "wahl" {
             WahlKnoepfe(optionen: a.optionenListe) { z in
@@ -876,6 +909,15 @@ struct UebungInhalt: View {
                 Sprecher.shared.sprich(text, code: "de-DE")
             }
         }
+        // Ein Diktat beginnt von selbst, auch wenn das Vorlesen sonst aus ist
+        if bewertet == nil, let a = aktuell, a.art == Diktat.art {
+            let id = a.persistentModelID
+            Task {
+                try? await Task.sleep(for: .milliseconds(450))
+                guard aktuell?.persistentModelID == id, bewertet == nil else { return }
+                diktatVorlesen(a)
+            }
+        }
         notiz = PKDrawing()
         eingabe = ""
         eingabe2 = ""
@@ -914,7 +956,7 @@ struct UebungInhalt: View {
             }
             melde(a, ok: gleich(eingabe, a.antwort) && gleich(eingabe2, a.antwort2),
                   erklaerung: a.erklaerung, gegeben: "\(eingabe) Rest \(eingabe2)")
-        case "text":
+        case "text", Diktat.art:
             let e = normalisiert(eingabe)
             guard !e.isEmpty else { return }
             melde(a, ok: e == normalisiert(a.antwort), erklaerung: a.erklaerung, gegeben: e)
@@ -969,6 +1011,8 @@ struct UebungInhalt: View {
             aktivesFeld = 1
             Haptik.fehler()
             withAnimation(.default) { wackeln += 1 }
+            // Beim Diktat das Wort vor dem zweiten Versuch noch einmal hören
+            if a.art == Diktat.art { diktatVorlesen(a) }
             return
         }
         let nachFehler = zweiterVersuch
@@ -1009,7 +1053,7 @@ struct UebungInhalt: View {
             let rechnung = a.rechnung.replacingOccurrences(of: "\n", with: " ").trimmingCharacters(in: .whitespaces)
             erklaerungText = a.art == "zahl"
                 ? (rechnung.hasSuffix("=") ? rechnung + " " + a.antwort : "Richtig: \(a.antwort)")
-                : (a.art == "text" ? "Richtig: \(a.antwort)" : "")
+                : ((a.art == "text" || a.art == Diktat.art) ? "Richtig: \(a.antwort)" : "")
         } else {
             erklaerungText = erklaerung
         }

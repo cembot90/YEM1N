@@ -1,0 +1,326 @@
+{
+ "klasse": "Klasse 3",
+ "fach": "Deutsch",
+ "arbeit": "Deutscharbeit 11.12. Diktat",
+ "uebungen": [
+  {
+   "titel": "Diktat: Nomen",
+   "gruppe": "Lernwörter 2: In der Natur",
+   "symbol": "ß",
+   "tipp": "Du hörst das Wort, einen Satz und noch einmal das Wort. Schreibe das Nomen mit Begleiter.",
+   "aufgaben": [
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Ich schicke dir einen lieben Gruß.",
+     "antwort": "der Gruß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Der Strauß ist ein großer Vogel.",
+     "antwort": "der Strauß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Das Spiel macht uns viel Spaß.",
+     "antwort": "der Spaß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Im Sommer ist das Gras grün.",
+     "antwort": "das Gras",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Mein linker Fuß tut weh.",
+     "antwort": "der Fuß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Auf dem Grill liegt ein Spieß.",
+     "antwort": "der Spieß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Zum Braten gibt es einen Kloß.",
+     "antwort": "der Kloß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Wir fahren mit dem Floß über den See.",
+     "antwort": "das Floß",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Die kleine Maus frisst Käse.",
+     "antwort": "die Maus",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Die Gans schnattert laut.",
+     "antwort": "die Gans",
+     "hinweis": "Hör genau hin: s oder ß? Nomen schreibst du groß."
+    }
+   ]
+  },
+  {
+   "titel": "Diktat: Verben",
+   "gruppe": "Lernwörter 2: In der Natur",
+   "symbol": "ß",
+   "tipp": "Du hörst das Wort, einen Satz und noch einmal das Wort.",
+   "aufgaben": [
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Der Hund beißt in den Knochen.",
+     "antwort": "beißt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Meine Freundin heißt Lena.",
+     "antwort": "heißt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Opa gießt die Blumen.",
+     "antwort": "gießt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Der Bach fließt durch das Tal.",
+     "antwort": "fließt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Mama liest ein Buch.",
+     "antwort": "liest",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Sie genießt die warme Sonne.",
+     "antwort": "genießt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Er schmeißt den Ball weit weg.",
+     "antwort": "schmeißt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Papa schließt die Tür.",
+     "antwort": "schließt",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Das Auto rast über die Straße.",
+     "antwort": "rast",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Tim löst das Rätsel.",
+     "antwort": "löst",
+     "hinweis": "Hör genau hin: s oder ß? Verben schreibst du klein."
+    }
+   ]
+  },
+  {
+   "titel": "Diktat: Nomen",
+   "gruppe": "Lernwörter 3: Gemeinsam leben",
+   "symbol": "h",
+   "tipp": "Du hörst das Wort, einen Satz und noch einmal das Wort. Schreibe das Nomen mit Begleiter.",
+   "aufgaben": [
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Mir wackelt ein Zahn.",
+     "antwort": "der Zahn",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Der Bär schläft in seiner Höhle.",
+     "antwort": "die Höhle",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Die Zahl sieben mag ich am liebsten.",
+     "antwort": "die Zahl",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Ich flüstere dir etwas ins Ohr.",
+     "antwort": "das Ohr",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Ein Jahr hat zwölf Monate.",
+     "antwort": "das Jahr",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Die Uhr zeigt halb acht.",
+     "antwort": "die Uhr",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Nach dem Baden brauche ich den Föhn.",
+     "antwort": "der Föhn",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Der Kloß schmeckt mit Soße am besten.",
+     "antwort": "der Kloß",
+     "hinweis": "Hier kommt kein h. Denk an das ß am Ende."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Der Bohrer macht ein Loch in die Wand.",
+     "antwort": "der Bohrer",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Auf dem Kuchen ist Sahne.",
+     "antwort": "die Sahne",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Für den Teig brauchen wir Mehl.",
+     "antwort": "das Mehl",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Im Garten wächst eine Bohne.",
+     "antwort": "die Bohne",
+     "hinweis": "Achte auf das h. Nomen schreibst du groß."
+    }
+   ]
+  },
+  {
+   "titel": "Diktat: andere Wörter",
+   "gruppe": "Lernwörter 3: Gemeinsam leben",
+   "symbol": "h",
+   "tipp": "Du hörst das Wort, einen Satz und noch einmal das Wort.",
+   "aufgaben": [
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Wir fahren morgen zu Oma.",
+     "antwort": "fahren",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Die Katze kann ich weich fühlen.",
+     "antwort": "fühlen",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Du musst den Teig gut rühren.",
+     "antwort": "rühren",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Wir wohnen in einem Haus mit Garten.",
+     "antwort": "wohnen",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Ich habe zehn Finger.",
+     "antwort": "zehn",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Am Abend wird es kühl.",
+     "antwort": "kühl",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Die Schweine wühlen im Schlamm.",
+     "antwort": "wühlen",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Ich gehe nicht ohne Jacke raus.",
+     "antwort": "ohne",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    },
+    {
+     "art": "diktat",
+     "frage": "Hör zu und schreibe das Wort.",
+     "rechnung": "Wir nehmen den Bus zur Schule.",
+     "antwort": "nehmen",
+     "hinweis": "Achte auf das h. Dieses Wort schreibst du klein."
+    }
+   ]
+  }
+ ]
+}

@@ -463,6 +463,58 @@ def probe():
     ]
 
 
+# ---------------------------------------------------------------- Diktat (ab dem Build mit Aufgabenart "diktat")
+
+def dik(wort, satz, hinweis):
+    """Die App liest Wort und Satz vor, das Kind tippt das Wort. Der Satz wird nie gezeigt."""
+    return {"art": "diktat", "frage": "Hör zu und schreibe das Wort.", "rechnung": satz, "antwort": wort,
+            "hinweis": hinweis}
+
+
+TIPP_SZ = "Hör genau hin: s oder ß? Nomen schreibst du groß."
+TIPP_H = "Achte auf das h. Nomen schreibst du groß."
+
+DIKTAT2_NOMEN = [dik(w, s, TIPP_SZ) for w, s in [
+    ("der Gruß", "Ich schicke dir einen lieben Gruß."), ("der Strauß", "Der Strauß ist ein großer Vogel."),
+    ("der Spaß", "Das Spiel macht uns viel Spaß."), ("das Gras", "Im Sommer ist das Gras grün."),
+    ("der Fuß", "Mein linker Fuß tut weh."), ("der Spieß", "Auf dem Grill liegt ein Spieß."),
+    ("der Kloß", "Zum Braten gibt es einen Kloß."), ("das Floß", "Wir fahren mit dem Floß über den See."),
+    ("die Maus", "Die kleine Maus frisst Käse."), ("die Gans", "Die Gans schnattert laut."),
+]]
+DIKTAT2_VERBEN = [dik(w, s, "Hör genau hin: s oder ß? Verben schreibst du klein.") for w, s in [
+    ("beißt", "Der Hund beißt in den Knochen."), ("heißt", "Meine Freundin heißt Lena."),
+    ("gießt", "Opa gießt die Blumen."), ("fließt", "Der Bach fließt durch das Tal."),
+    ("liest", "Mama liest ein Buch."), ("genießt", "Sie genießt die warme Sonne."),
+    ("schmeißt", "Er schmeißt den Ball weit weg."), ("schließt", "Papa schließt die Tür."),
+    ("rast", "Das Auto rast über die Straße."), ("löst", "Tim löst das Rätsel."),
+]]
+DIKTAT3_NOMEN = [dik(w, s, h) for w, s, h in [
+    ("der Zahn", "Mir wackelt ein Zahn.", TIPP_H), ("die Höhle", "Der Bär schläft in seiner Höhle.", TIPP_H),
+    ("die Zahl", "Die Zahl sieben mag ich am liebsten.", TIPP_H), ("das Ohr", "Ich flüstere dir etwas ins Ohr.", TIPP_H),
+    ("das Jahr", "Ein Jahr hat zwölf Monate.", TIPP_H), ("die Uhr", "Die Uhr zeigt halb acht.", TIPP_H),
+    ("der Föhn", "Nach dem Baden brauche ich den Föhn.", TIPP_H),
+    ("der Kloß", "Der Kloß schmeckt mit Soße am besten.", "Hier kommt kein h. Denk an das ß am Ende."),
+    ("der Bohrer", "Der Bohrer macht ein Loch in die Wand.", TIPP_H), ("die Sahne", "Auf dem Kuchen ist Sahne.", TIPP_H),
+    ("das Mehl", "Für den Teig brauchen wir Mehl.", TIPP_H), ("die Bohne", "Im Garten wächst eine Bohne.", TIPP_H),
+]]
+DIKTAT3_REST = [dik(w, s, "Achte auf das h. Dieses Wort schreibst du klein.") for w, s in [
+    ("fahren", "Wir fahren morgen zu Oma."), ("fühlen", "Die Katze kann ich weich fühlen."),
+    ("rühren", "Du musst den Teig gut rühren."), ("wohnen", "Wir wohnen in einem Haus mit Garten."),
+    ("zehn", "Ich habe zehn Finger."), ("kühl", "Am Abend wird es kühl."),
+    ("wühlen", "Die Schweine wühlen im Schlamm."), ("ohne", "Ich gehe nicht ohne Jacke raus."),
+    ("nehmen", "Wir nehmen den Bus zur Schule."),
+]]
+
+
+def diktat():
+    return [
+        uebung("Diktat: Nomen", LW2, "ß", DIKTAT2_NOMEN, "Du hörst das Wort, einen Satz und noch einmal das Wort. Schreibe das Nomen mit Begleiter."),
+        uebung("Diktat: Verben", LW2, "ß", DIKTAT2_VERBEN, "Du hörst das Wort, einen Satz und noch einmal das Wort."),
+        uebung("Diktat: Nomen", LW3, "h", DIKTAT3_NOMEN, "Du hörst das Wort, einen Satz und noch einmal das Wort. Schreibe das Nomen mit Begleiter."),
+        uebung("Diktat: andere Wörter", LW3, "h", DIKTAT3_REST, "Du hörst das Wort, einen Satz und noch einmal das Wort."),
+    ]
+
+
 def pruefe(paket):
     """Kleine Sicherungen: keine leeren Felder, keine Gedankenstriche, keine doppelte Aufgabe in einer Übung."""
     n = 0
@@ -474,6 +526,9 @@ def pruefe(paket):
             assert a["antwort"] == a["antwort"].strip(), a
             for feld in a.values():
                 assert "–" not in feld and "—" not in feld, a
+            if a["art"] == "diktat":
+                # Das Wort muss im Satz vorkommen, sonst passt das Gesprochene nicht zusammen
+                assert a["antwort"].split()[-1] in a["rechnung"], a
             schluessel = (a["frage"], a["rechnung"])
             assert schluessel not in gesehen, a
             gesehen.add(schluessel)
@@ -493,3 +548,4 @@ def schreibe(name, titel, uebungen):
 if __name__ == "__main__":
     schreibe("deutsch-klassenarbeit-2026-12-11-alles.json", "Deutscharbeit 11.12. Alles üben", alles())
     schreibe("deutsch-klassenarbeit-2026-12-11-probe.json", "Deutscharbeit 11.12. Probe", probe())
+    schreibe("deutsch-klassenarbeit-2026-12-11-diktat.json", "Deutscharbeit 11.12. Diktat", diktat())

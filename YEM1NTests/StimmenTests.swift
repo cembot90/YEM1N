@@ -27,6 +27,22 @@ struct StimmenTests {
         #expect(!t.contains("·"))
     }
 
+    // MARK: Diktat
+
+    @Test func diktatSprichtWortSatzWort() {
+        #expect(Diktat.sprechtext(wort: "der Gruß", satz: "Ich schicke dir einen Gruß.")
+                == "der Gruß. Ich schicke dir einen Gruß. der Gruß.")
+        #expect(Diktat.sprechtext(wort: "beißt", satz: "Der Hund beißt nicht") == "beißt. Der Hund beißt nicht. beißt.")
+        #expect(Diktat.sprechtext(wort: "Floß", satz: "Wo ist das Floß?") == "Floß. Wo ist das Floß? Floß.")
+        #expect(Diktat.sprechtext(wort: "zehn", satz: "") == "zehn.")
+        #expect(Diktat.sprechtext(wort: "", satz: "Ein Satz.") == "")
+    }
+
+    @Test func diktatHatKeinenNormalenLautsprecherAberEinenZweitenVersuch() {
+        #expect(!VorleseText.vorlesbar(art: Diktat.art))
+        #expect(ZweiterVersuch.erlaubt(art: Diktat.art, optionen: 0, probe: false))
+    }
+
     // MARK: Pakete
 
     @Test func paketeSindVollstaendig() {

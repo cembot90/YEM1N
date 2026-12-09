@@ -18,9 +18,9 @@ enum VorleseText {
     nonisolated static let automatischSchluessel = "autoVorlesen"
 
     /// Aufgaben mit Lautsprecher. Bei Rechtschreibung würde das Vorlesen die Lösung verraten,
-    /// und eine Zahlenmauer lässt sich nicht sinnvoll vorlesen.
+    /// und eine Zahlenmauer lässt sich nicht sinnvoll vorlesen. Das Diktat hat seinen eigenen Knopf.
     nonisolated static func vorlesbar(art: String) -> Bool {
-        art != "text" && art != "mauer"
+        art != "text" && art != "mauer" && art != Diktat.art
     }
 
     /// Der Text so, wie er gesprochen wird: ohne Bilder und Emojis,
@@ -52,5 +52,22 @@ enum VorleseText {
         ]
         for (alt, neu) in tausch { t = t.replacingOccurrences(of: alt, with: neu) }
         return t
+    }
+}
+
+/// Diktat: Die App liest ein Wort vor, das Kind tippt es, ohne es zu sehen (Aufgabenart "diktat").
+/// In `antwort` steht das Wort, in `rechnung` darf ein Satz mit dem Wort stehen. Der Satz wird nur
+/// gesprochen und nie gezeigt. Gleiche Regeln wie `logik/Diktat.kt` bei Android.
+enum Diktat {
+    nonisolated static let art = "diktat"
+
+    /// Erst das Wort, dann der Satz dazu, dann noch einmal das Wort. So diktiert auch die Lehrerin.
+    nonisolated static func sprechtext(wort: String, satz: String) -> String {
+        let w = VorleseText.gesprochen(wort)
+        let s = VorleseText.gesprochen(satz)
+        if w.isEmpty { return "" }
+        if s.isEmpty { return w + "." }
+        let ende = (s.hasSuffix(".") || s.hasSuffix("!") || s.hasSuffix("?")) ? "" : "."
+        return w + ". " + s + ende + " " + w + "."
     }
 }

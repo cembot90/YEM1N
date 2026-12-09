@@ -585,9 +585,12 @@ final class Sprecher {
 
     /// `tonhoehe` bleibt normalerweise bei 1. Nur das Haustier spricht etwas höher.
     /// `stimmung` hört man nur bei der Gerätestimme Thorsten (fröhlich oder leise).
-    func sprich(_ text: String, code: String, tonhoehe: Float = 1.0, stimmung: SprechStimmung = .normal) {
+    /// `immer` spricht auch, wenn das Vorlesen ausgeschaltet ist (Diktat, ohne Ton geht es nicht).
+    /// `langsam` ist für das Diktat mit der iOS-Stimme.
+    func sprich(_ text: String, code: String, tonhoehe: Float = 1.0, stimmung: SprechStimmung = .normal,
+                immer: Bool = false, langsam: Bool = false) {
         let an = UserDefaults.standard.object(forKey: "sprachTon") as? Bool ?? true
-        guard an, !text.isEmpty else { return }
+        guard an || immer, !text.isEmpty else { return }
         sitzungEinrichten()
         still()
         if NatuerlicheStimme.an {
@@ -601,14 +604,14 @@ final class Sprecher {
                         text, paket: paket, stimmung: stimmung, tonhoehe: hoehe,
                         nochGueltig: { self.satzNummer == meine })
                     if !geklappt, self.satzNummer == meine {
-                        self.sprichMitIOS(text, code: code, tonhoehe: tonhoehe)
+                        self.sprichMitIOS(text, code: code, tonhoehe: tonhoehe, langsam: langsam)
                     }
                 }
                 return
             }
         }
         // 2. iOS-Stimme
-        sprichMitIOS(text, code: code, tonhoehe: tonhoehe)
+        sprichMitIOS(text, code: code, tonhoehe: tonhoehe, langsam: langsam)
     }
 
     /// Spielt den Probesatz mit der Gerätestimme, auch wenn natürliche Stimmen aus sind.
@@ -628,13 +631,14 @@ final class Sprecher {
         }
     }
 
-    private func sprichMitIOS(_ text: String, code: String, tonhoehe: Float) {
+    private func sprichMitIOS(_ text: String, code: String, tonhoehe: Float, langsam: Bool = false) {
+        let tempo: Float = langsam ? 0.8 : 0.95
         let u = AVSpeechUtterance(string: text)
         u.voice = stimme(code)
         // Normales Sprechtempo, nur einen Hauch langsamer für Kinder.
         // Tonhöhe bleibt natürlich, verstellte Tonhöhe klingt schnell nach Roboter.
         // Ausnahme ist das Haustier: Eine kleine, hohe Stimme passt zu ihm.
-        u.rate = AVSpeechUtteranceDefaultSpeechRate * 0.95
+        u.rate = AVSpeechUtteranceDefaultSpeechRate * tempo
         u.pitchMultiplier = min(max(tonhoehe, 0.5), 2.0)
         u.preUtteranceDelay = 0
         u.postUtteranceDelay = 0
