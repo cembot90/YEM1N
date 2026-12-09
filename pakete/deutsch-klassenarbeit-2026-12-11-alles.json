@@ -14,80 +14,70 @@
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Gru_",
      "antwort": "der Gruß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Gruß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Strau_",
      "antwort": "der Strauß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Strauß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Spa_",
      "antwort": "der Spaß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Spaß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "das Gra_",
      "antwort": "das Gras",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "das Gras"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Fu_",
      "antwort": "der Fuß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Fuß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Spie_",
      "antwort": "der Spieß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Spieß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Klo_",
      "antwort": "der Kloß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Kloß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "das Flo_",
      "antwort": "das Floß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "das Floß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Mau_",
      "antwort": "die Maus",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "die Maus"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Gan_",
      "antwort": "die Gans",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "die Gans"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
@@ -182,40 +172,35 @@
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Ich schreibe Oma eine Karte mit einem lieben ___.",
      "antwort": "Gruß",
-     "hinweis": "Es beginnt mit Gr.",
-     "erklaerung": "Gruß"
+     "hinweis": "Es beginnt mit Gr."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Mama bekommt einen bunten ___ Blumen.",
      "antwort": "Strauß",
-     "hinweis": "Es beginnt mit Str.",
-     "erklaerung": "Strauß"
+     "hinweis": "Es beginnt mit Str."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Das Spiel macht uns viel ___.",
      "antwort": "Spaß",
-     "hinweis": "Es beginnt mit Sp.",
-     "erklaerung": "Spaß"
+     "hinweis": "Es beginnt mit Sp."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Die Kuh frisst grünes ___.",
      "antwort": "Gras",
-     "hinweis": "Es beginnt mit Gr.",
-     "erklaerung": "Gras"
+     "hinweis": "Es beginnt mit Gr."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Der Schuh passt nicht an meinen ___.",
      "antwort": "Fuß",
-     "hinweis": "Es beginnt mit F.",
-     "erklaerung": "Fuß"
+     "hinweis": "Es beginnt mit F."
     },
     {
      "art": "text",
@@ -262,40 +247,35 @@
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Wir braten das Fleisch am ___ über dem Feuer.",
      "antwort": "Spieß",
-     "hinweis": "Es beginnt mit Sp.",
-     "erklaerung": "Spieß"
+     "hinweis": "Es beginnt mit Sp."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Zum Braten gibt es einen runden ___ aus Kartoffeln.",
      "antwort": "Kloß",
-     "hinweis": "Es beginnt mit Kl.",
-     "erklaerung": "Kloß"
+     "hinweis": "Es beginnt mit Kl."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Wir fahren mit einem ___ aus Holz über den See.",
      "antwort": "Floß",
-     "hinweis": "Es beginnt mit Fl.",
-     "erklaerung": "Floß"
+     "hinweis": "Es beginnt mit Fl."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Die Katze jagt eine kleine graue ___.",
      "antwort": "Maus",
-     "hinweis": "Es beginnt mit M.",
-     "erklaerung": "Maus"
+     "hinweis": "Es beginnt mit M."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Auf der Wiese schnattert eine weiße ___.",
      "antwort": "Gans",
-     "hinweis": "Es beginnt mit G.",
-     "erklaerung": "Gans"
+     "hinweis": "Es beginnt mit G."
     },
     {
      "art": "text",
@@ -524,168 +504,147 @@
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Za_n",
      "antwort": "der Zahn",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "der Zahn"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Hö_le",
      "antwort": "die Höhle",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "die Höhle"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Za_l",
      "antwort": "die Zahl",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "die Zahl"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "das O_r",
      "antwort": "das Ohr",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "das Ohr"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "das Ja_r",
      "antwort": "das Jahr",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "das Jahr"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die U_r",
      "antwort": "die Uhr",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "die Uhr"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Fö_n",
      "antwort": "der Föhn",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "der Föhn"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Klo_",
      "antwort": "der Kloß",
-     "hinweis": "s oder ß?",
-     "erklaerung": "der Kloß"
+     "hinweis": "s oder ß?"
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Bo_rer",
      "antwort": "der Bohrer",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "der Bohrer"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Sa_ne",
      "antwort": "die Sahne",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "die Sahne"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "das Me_l",
      "antwort": "das Mehl",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "das Mehl"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Bo_ne",
      "antwort": "die Bohne",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "die Bohne"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "fa_ren",
      "antwort": "fahren",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "fahren"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "fü_len",
      "antwort": "fühlen",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "fühlen"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "rü_ren",
      "antwort": "rühren",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "rühren"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "wo_nen",
      "antwort": "wohnen",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "wohnen"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "ze_n",
      "antwort": "zehn",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "zehn"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "kü_l",
      "antwort": "kühl",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "kühl"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "wü_len",
      "antwort": "wühlen",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "wühlen"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "o_ne",
      "antwort": "ohne",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "ohne"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "ne_men",
      "antwort": "nehmen",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "nehmen"
+     "hinweis": "Der Selbstlaut klingt lang."
     }
    ]
   },
@@ -700,48 +659,42 @@
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Mir wackelt vorne ein ___.",
      "antwort": "Zahn",
-     "hinweis": "Es beginnt mit Z.",
-     "erklaerung": "Zahn"
+     "hinweis": "Es beginnt mit Z."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Der Bär schläft im Winter in seiner ___.",
      "antwort": "Höhle",
-     "hinweis": "Es beginnt mit H.",
-     "erklaerung": "Höhle"
+     "hinweis": "Es beginnt mit H."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Die Sieben ist meine liebste ___.",
      "antwort": "Zahl",
-     "hinweis": "Es beginnt mit Z.",
-     "erklaerung": "Zahl"
+     "hinweis": "Es beginnt mit Z."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Oma flüstert mir etwas ins ___.",
      "antwort": "Ohr",
-     "hinweis": "Es beginnt mit O.",
-     "erklaerung": "Ohr"
+     "hinweis": "Es beginnt mit O."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Zwölf Monate sind ein ___.",
      "antwort": "Jahr",
-     "hinweis": "Es beginnt mit J.",
-     "erklaerung": "Jahr"
+     "hinweis": "Es beginnt mit J."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Wie spät ist es? Schau auf die ___.",
      "antwort": "Uhr",
-     "hinweis": "Es beginnt mit U.",
-     "erklaerung": "Uhr"
+     "hinweis": "Es beginnt mit U."
     },
     {
      "art": "text",
@@ -780,64 +733,56 @@
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Nach dem Duschen trockne ich die Haare mit dem ___.",
      "antwort": "Föhn",
-     "hinweis": "Es beginnt mit F.",
-     "erklaerung": "Föhn"
+     "hinweis": "Es beginnt mit F."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Auf meinem Teller liegt ein dicker ___ mit Soße.",
      "antwort": "Kloß",
-     "hinweis": "Es beginnt mit Kl.",
-     "erklaerung": "Kloß"
+     "hinweis": "Es beginnt mit Kl."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Papa macht mit dem ___ ein Loch in die Wand.",
      "antwort": "Bohrer",
-     "hinweis": "Es beginnt mit B.",
-     "erklaerung": "Bohrer"
+     "hinweis": "Es beginnt mit B."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Auf den Kuchen kommt süße ___.",
      "antwort": "Sahne",
-     "hinweis": "Es beginnt mit S.",
-     "erklaerung": "Sahne"
+     "hinweis": "Es beginnt mit S."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Für das Brot braucht der Bäcker viel ___.",
      "antwort": "Mehl",
-     "hinweis": "Es beginnt mit M.",
-     "erklaerung": "Mehl"
+     "hinweis": "Es beginnt mit M."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Im Garten wächst eine grüne ___ an der Stange.",
      "antwort": "Bohne",
-     "hinweis": "Es beginnt mit B.",
-     "erklaerung": "Bohne"
+     "hinweis": "Es beginnt mit B."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es als Wort.",
      "rechnung": "Neun und eins sind ___.",
      "antwort": "zehn",
-     "hinweis": "Schreibe die Zahl als Wort.",
-     "erklaerung": "zehn"
+     "hinweis": "Schreibe die Zahl als Wort."
     },
     {
      "art": "text",
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Im Keller ist es dunkel und ___.",
      "antwort": "kühl",
-     "hinweis": "Es ist das Gegenteil von warm.",
-     "erklaerung": "kühl"
+     "hinweis": "Es ist das Gegenteil von warm."
     },
     {
      "art": "text",
@@ -852,8 +797,7 @@
      "frage": "Welches Lernwort fehlt? Schreibe es.",
      "rechnung": "Bei Regen gehe ich nie ___ Jacke aus dem Haus.",
      "antwort": "ohne",
-     "hinweis": "Es ist das Gegenteil von mit.",
-     "erklaerung": "ohne"
+     "hinweis": "Es ist das Gegenteil von mit."
     },
     {
      "art": "text",
@@ -1093,48 +1037,42 @@
      "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
      "rechnung": "kühl, eisgekühlt, Kühlhaus",
      "antwort": "kühl",
-     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
-     "erklaerung": "kühl"
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt."
     },
     {
      "art": "text",
      "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
      "rechnung": "Zahl, gezählt, bezahlt",
      "antwort": "zahl",
-     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
-     "erklaerung": "zahl"
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt."
     },
     {
      "art": "text",
      "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
      "rechnung": "Fehler, gefehlt, verfehlen",
      "antwort": "fehl",
-     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
-     "erklaerung": "fehl"
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt."
     },
     {
      "art": "text",
      "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
      "rechnung": "Lehrer, Lehrerin, belehrt",
      "antwort": "lehr",
-     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
-     "erklaerung": "lehr"
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt."
     },
     {
      "art": "text",
      "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
      "rechnung": "dehnen, dehnbar, gedehnt",
      "antwort": "dehn",
-     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
-     "erklaerung": "dehn"
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt."
     },
     {
      "art": "text",
      "frage": "Welcher Wortstamm steckt in allen drei Wörtern? Schreibe ihn klein.",
      "rechnung": "eingerahmt, umrahmen, Holzrahmen",
      "antwort": "rahm",
-     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt.",
-     "erklaerung": "rahm"
+     "hinweis": "Der Wortstamm ist der Teil, der gleich bleibt."
     }
    ]
   },
@@ -1148,80 +1086,70 @@
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Der Rahmen ist aus Holz.",
      "antwort": "Rahmen",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Rahmen"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Mia fährt mit dem Rad.",
      "antwort": "fährt",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "fährt"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Auf der Straße lauern viele Gefahren.",
      "antwort": "Gefahren",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Gefahren"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Das war ein gutes Gefühl.",
      "antwort": "Gefühl",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Gefühl"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Vorne am Rad leuchtet ein Strahler.",
      "antwort": "Strahler",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Strahler"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Der Zug kommt sowohl am Montag als auch am Samstag.",
      "antwort": "sowohl",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "sowohl"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Ich kenne alle Verkehrsregeln.",
      "antwort": "Verkehrsregeln",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Verkehrsregeln"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Die Milch ist im Kühlschrank.",
      "antwort": "Kühlschrank",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Kühlschrank"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Tim hat zwei Fehltage.",
      "antwort": "Fehltage",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Fehltage"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Das Gummi ist dehnbar.",
      "antwort": "dehnbar",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "dehnbar"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     }
    ]
   },
@@ -1235,112 +1163,98 @@
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Schuhe",
      "antwort": "Schu-he",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Schu-he"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Kühe",
      "antwort": "Kü-he",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Kü-he"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "drehen",
      "antwort": "dre-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "dre-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "stehen",
      "antwort": "ste-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "ste-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Mühe",
      "antwort": "Mü-he",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Mü-he"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Ruhe",
      "antwort": "Ru-he",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Ru-he"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Nähe",
      "antwort": "Nä-he",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Nä-he"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "sehen",
      "antwort": "se-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "se-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Rehe",
      "antwort": "Re-he",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Re-he"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Zehen",
      "antwort": "Ze-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Ze-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "flehen",
      "antwort": "fle-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "fle-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "ziehen",
      "antwort": "zie-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "zie-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "wehen",
      "antwort": "we-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "we-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "drohen",
      "antwort": "dro-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "dro-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     }
    ]
   },
@@ -1561,112 +1475,98 @@
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "sprach___",
      "antwort": "sprachlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "sprachlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "ängst___",
      "antwort": "ängstlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "ängstlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "kräft___",
      "antwort": "kräftig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "kräftig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "schwier___",
      "antwort": "schwierig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "schwierig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "schreck___",
      "antwort": "schrecklich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "schrecklich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "kuschel___",
      "antwort": "kuschelig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "kuschelig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "biss___",
      "antwort": "bissig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "bissig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "abenteuer___",
      "antwort": "abenteuerlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "abenteuerlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "traur___",
      "antwort": "traurig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "traurig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "ärger___",
      "antwort": "ärgerlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "ärgerlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "lust___",
      "antwort": "lustig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "lustig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "unheim___",
      "antwort": "unheimlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "unheimlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "fröh___",
      "antwort": "fröhlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "fröhlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "leser___",
      "antwort": "leserlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "leserlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     }
    ]
   },
@@ -1768,96 +1668,84 @@
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Mina hat große Wut im Bauch.",
      "antwort": "Wut",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Wut"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Der Junge schreit voller Zorn.",
      "antwort": "Zorn",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Zorn"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Papa hat heute gute Laune.",
      "antwort": "Laune",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Laune"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Lisa hat Ärger mit ihrer Schwester.",
      "antwort": "Ärger",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Ärger"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Ben hat keine Lust auf das Spiel.",
      "antwort": "Lust",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Lust"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Meine Freundin hat eine tolle Idee.",
      "antwort": "Idee",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Idee"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Der Hund hat Angst vor dem Gewitter.",
      "antwort": "Angst",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Angst"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Das Kind braucht Mut auf dem Sprungbrett.",
      "antwort": "Mut",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Mut"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Oma strahlt vor Freude über den Brief.",
      "antwort": "Freude",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Freude"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Im Auto bekommt Tim Langeweile.",
      "antwort": "Langeweile",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Langeweile"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Nach dem Sport hat Ole großen Durst.",
      "antwort": "Durst",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Durst"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Alle Menschen wünschen sich Frieden.",
      "antwort": "Frieden",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Frieden"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     }
    ]
   },
@@ -1871,80 +1759,70 @@
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Tim hat großen hunger.",
      "antwort": "Hunger",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Hunger"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Das Fest macht allen spaß.",
      "antwort": "Spaß",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Spaß"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Ich habe vor der Arbeit keine angst.",
      "antwort": "Angst",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Angst"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Zum Geburtstag wünsche ich dir viel glück.",
      "antwort": "Glück",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Glück"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "In der Nacht hatte Lena einen albtraum.",
      "antwort": "Albtraum",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Albtraum"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Vom Lärm bekommt Mama kopfschmerzen.",
      "antwort": "Kopfschmerzen",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Kopfschmerzen"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Wir brauchen frische luft im Zimmer.",
      "antwort": "Luft",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Luft"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Mit viel mut klettert Ali auf den Baum.",
      "antwort": "Mut",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Mut"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Das war eine schöne überraschung.",
      "antwort": "Überraschung",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Überraschung"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "So eine gemeinheit!",
      "antwort": "Gemeinheit",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Gemeinheit"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     }
    ]
   },
@@ -2965,80 +2843,70 @@
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "sho__en",
      "antwort": "shoppen",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "shoppen"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Ki_s",
      "antwort": "Kids",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Kids"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Rest__rant",
      "antwort": "Restaurant",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Restaurant"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "J_b",
      "antwort": "Job",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Job"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Stor_",
      "antwort": "Story",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Story"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Sk_teb__rd",
      "antwort": "Skateboard",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Skateboard"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Sheri__",
      "antwort": "Sheriff",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Sheriff"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Bab_",
      "antwort": "Baby",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Baby"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Part_",
      "antwort": "Party",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Party"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     },
     {
      "art": "text",
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "jo__en",
      "antwort": "joggen",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "joggen"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     }
    ]
   },

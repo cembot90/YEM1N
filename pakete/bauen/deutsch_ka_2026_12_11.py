@@ -19,7 +19,10 @@ def t(frage, rechnung, antwort, hinweis="", erklaerung=""):
     a = {"art": "text", "frage": frage, "rechnung": rechnung, "antwort": antwort}
     if hinweis:
         a["hinweis"] = hinweis
-    a["erklaerung"] = erklaerung or antwort
+    # Ohne eigene Erklärung zeigt die App von selbst die richtige Antwort. Das hält das Paket klein
+    # genug für die Familie (höchstens 80000 Zeichen).
+    if erklaerung and erklaerung != antwort:
+        a["erklaerung"] = erklaerung
     return a
 
 

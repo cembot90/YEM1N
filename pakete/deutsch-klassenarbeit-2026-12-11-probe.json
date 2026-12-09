@@ -13,24 +13,21 @@
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Strau_",
      "antwort": "der Strauß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Strauß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "das Gra_",
      "antwort": "das Gras",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "das Gras"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
      "frage": "s oder ß? Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Spie_",
      "antwort": "der Spieß",
-     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s.",
-     "erklaerung": "der Spieß"
+     "hinweis": "Sprich das Wort in der Mehrzahl. Hörst du ein weiches s, dann schreibe s."
     },
     {
      "art": "text",
@@ -76,32 +73,28 @@
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "die Hö_le",
      "antwort": "die Höhle",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "die Höhle"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Fö_n",
      "antwort": "der Föhn",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "der Föhn"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort mit Begleiter.",
      "rechnung": "der Bo_rer",
      "antwort": "der Bohrer",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "der Bohrer"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
      "frage": "Ein Buchstabe fehlt. Schreibe das Lernwort.",
      "rechnung": "fa_ren",
      "antwort": "fahren",
-     "hinweis": "Der Selbstlaut klingt lang.",
-     "erklaerung": "fahren"
+     "hinweis": "Der Selbstlaut klingt lang."
     },
     {
      "art": "text",
@@ -116,8 +109,7 @@
      "frage": "Welches Lernwort fehlt? Schreibe es als Wort.",
      "rechnung": "Neun und eins sind ___.",
      "antwort": "zehn",
-     "hinweis": "Schreibe die Zahl als Wort.",
-     "erklaerung": "zehn"
+     "hinweis": "Schreibe die Zahl als Wort."
     },
     {
      "art": "text",
@@ -155,32 +147,28 @@
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Mia fährt mit dem Rad.",
      "antwort": "fährt",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "fährt"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "In dem Satz steht ein Wort mit Dehnungs-h. Schreibe es auf.",
      "rechnung": "Das war ein gutes Gefühl.",
      "antwort": "Gefühl",
-     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r.",
-     "erklaerung": "Gefühl"
+     "hinweis": "Das h steht nach einem langen Selbstlaut und vor l, m, n oder r."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "drehen",
      "antwort": "dre-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "dre-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     },
     {
      "art": "text",
      "frage": "Trenne das Wort nach Silben. Schreibe so: ge-hen",
      "rechnung": "Zehen",
      "antwort": "Ze-hen",
-     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe.",
-     "erklaerung": "Ze-hen"
+     "hinweis": "Klatsche das Wort. Das h gehört zur zweiten Silbe."
     }
    ]
   },
@@ -226,16 +214,14 @@
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "schwier___",
      "antwort": "schwierig",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "schwierig"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     },
     {
      "art": "text",
      "frage": "ig oder lich? Schreibe das ganze Adjektiv.",
      "rechnung": "abenteuer___",
      "antwort": "abenteuerlich",
-     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch.",
-     "erklaerung": "abenteuerlich"
+     "hinweis": "Verlängere das Wort: ein ...er Tag. Dann hörst du g oder ch."
     }
    ]
   },
@@ -249,40 +235,35 @@
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Mina hat große Wut im Bauch.",
      "antwort": "Wut",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Wut"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Meine Freundin hat eine tolle Idee.",
      "antwort": "Idee",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Idee"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Welches Nomen im Satz ist ein Gefühl oder ein Gedanke? Schreibe es auf.",
      "rechnung": "Im Auto bekommt Tim Langeweile.",
      "antwort": "Langeweile",
-     "hinweis": "Das Nomen kannst du nicht anfassen.",
-     "erklaerung": "Langeweile"
+     "hinweis": "Das Nomen kannst du nicht anfassen."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Tim hat großen hunger.",
      "antwort": "Hunger",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Hunger"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     },
     {
      "art": "text",
      "frage": "Ein Nomen ist falsch klein geschrieben. Schreibe es richtig.",
      "rechnung": "Das war eine schöne überraschung.",
      "antwort": "Überraschung",
-     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß.",
-     "erklaerung": "Überraschung"
+     "hinweis": "Nomen für Gefühle und Gedanken schreibt man groß."
     }
    ]
   },
@@ -501,8 +482,7 @@
      "frage": "Hier fehlen Buchstaben. Schreibe das Fremdwort richtig.",
      "rechnung": "Sheri__",
      "antwort": "Sheriff",
-     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht.",
-     "erklaerung": "Sheriff"
+     "hinweis": "Fremdwörter schreibt man anders, als man sie spricht."
     }
    ]
   },
