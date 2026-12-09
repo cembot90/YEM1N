@@ -244,7 +244,7 @@
 			mainGroup = 000000000000000000000001;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				27120F34308583D100CA070B /* XCRemoteSwiftPackageReference "sherpa-onnx" */,
+				27120F34308583D100CA070B /* XCLocalSwiftPackageReference "Bibliotheken/SherpaOnnx" */,
 			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
@@ -693,21 +693,16 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		27120F34308583D100CA070B /* XCRemoteSwiftPackageReference "sherpa-onnx" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/k2-fsa/sherpa-onnx";
-			requirement = {
-				kind = exactVersion;
-				version = 1.13.8;
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		27120F34308583D100CA070B /* XCLocalSwiftPackageReference "Bibliotheken/SherpaOnnx" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Bibliotheken/SherpaOnnx;
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		27120F35308584AF00CA070B /* sherpa-onnx-shared */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27120F34308583D100CA070B /* XCRemoteSwiftPackageReference "sherpa-onnx" */;
 			productName = "sherpa-onnx-shared";
 		};
 /* End XCSwiftPackageProductDependency section */

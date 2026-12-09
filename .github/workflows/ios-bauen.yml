@@ -12,6 +12,7 @@ on:
       - "YEM1NTests/**"
       - "YEM1NWidget/**"
       - "YEM1N.xcodeproj/**"
+      - "Bibliotheken/**"
       - ".github/workflows/ios-bauen.yml"
   workflow_dispatch:
 
@@ -33,6 +34,24 @@ jobs:
         run: |
           xcodebuild -version
           xcrun simctl list devices available | head -30
+
+      # Wie bei Xcode Cloud: Pakete holen, ohne dass Xcode selbst neue Versionen aussuchen darf.
+      # Zeigt auch, wie lange das Holen dauert.
+      - name: Pakete holen
+        run: |
+          start=$(date +%s)
+          xcodebuild -resolvePackageDependencies \
+            -project YEM1N.xcodeproj -scheme YEM1N \
+            -disableAutomaticPackageResolution -onlyUsePackageVersionsFromResolvedFile \
+            > pakete.txt 2>&1
+          rc=$?
+          tail -n 25 pakete.txt
+          echo "Pakete holen: $(( $(date +%s) - start )) Sekunden"
+          if [ $rc -ne 0 ]; then
+            fehler=$(grep -E "error:" pakete.txt | head -10 | cut -c1-400 | sed ':a;N;$!ba;s/%/%25/g;s/\n/%0A/g')
+            echo "::error title=Pakete::${fehler}"
+          fi
+          exit $rc
 
       - name: Bauen und testen
         run: |
