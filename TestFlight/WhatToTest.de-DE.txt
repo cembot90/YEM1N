@@ -1,0 +1,17 @@
+Neu in diesem Build:
+
+TECHNIK IM HINTERGRUND
+Die App wird jetzt schneller gebaut. An Aussehen und Bedienung ändert sich nichts.
+
+GERÄTESTIMMEN
+Die natürlichen Stimmen kommen über einen anderen Weg in die App. Sie sollen genauso klingen wie vorher.
+
+DIKTAT (seit dem letzten Build)
+Bei Diktat-Aufgaben wird ein Wort vorgelesen und getippt. Der große Lautsprecher liest es noch einmal vor.
+
+Bitte besonders ausprobieren:
+1. Einstellungen öffnen und eine Gerätestimme probehören.
+2. Eine Aufgabe vorlesen lassen.
+3. Ein Diktat starten und hören, ob das Wort klar gesprochen wird.
+
+Feedback bitte über TestFlight oder die Infoseite in den Einstellungen.

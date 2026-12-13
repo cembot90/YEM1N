@@ -58,6 +58,11 @@ in einfachen Worten, mit wenigen Dingen zum Ausprobieren. Reine Änderungen an
 `docs/` ändern die App nicht und brauchen keinen Text. Die Buildnummer vergibt
 Xcode Cloud, Claude nennt sie nur, wenn Cem sie kennt.
 
+Der Text steht in `TestFlight/WhatToTest.de-DE.txt` (und gleich noch einmal in `WhatToTest.en-US.txt`, falls
+App Store Connect die App auf Englisch führt). Xcode Cloud übernimmt ihn von selbst in TestFlight. Claude ändert
+beide Dateien im selben Push wie die App-Änderung und zeigt Cem den Text zusätzlich im Chat. Weil die Buildnummer
+vorher nicht feststeht, heißt die Kopfzeile in der Datei "Neu in diesem Build:". Höchstens 4000 Zeichen.
+
 Vorlage:
 - Kopfzeile: "Neu in Build N (seit Build M):"
 - Abschnitte in Großbuchstaben je Neuerung, kurze Sätze
